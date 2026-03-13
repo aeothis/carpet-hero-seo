@@ -1,0 +1,66 @@
+{
+  "slug": "carpet-cleaning-for-allergies-calgary",
+  "type": "service",
+  "meta": {
+    "title": "Carpet Cleaning for Allergies Calgary | Dust Mite & Allergen Removal | Carpet Hero",
+    "description": "Professional allergen carpet cleaning in Calgary. Removes dust mites, pet dander, and pollen. Non-toxic, safe for sensitive families. Call Adam at 403-400-4026.",
+    "keywords": ["carpet cleaning for allergies Calgary", "dust mite carpet cleaning Calgary", "allergen removal carpet Calgary", "hypoallergenic carpet cleaning Calgary"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning for Allergies in Calgary",
+    "subtitle": "Remove the dust mites, pet dander, and allergens buried in your carpet that a vacuum can't reach.",
+    "service_area": "Calgary, Airdrie, Chestermere, Okotoks, and Cochrane",
+    "intro": "Carpets are one of the biggest allergen reservoirs in a home. Dust mites, pet dander, pollen, and mould spores collect deep in carpet fibres where standard vacuuming barely touches them. Carpet Hero's hot water extraction process physically removes these allergens rather than just treating the surface, providing real relief for allergy and asthma sufferers in Calgary homes.",
+    "highlights": [
+      {
+        "icon": "🤧",
+        "heading": "Dust Mite Removal",
+        "body": "Hot water extraction at professional temperatures is effective at removing dust mites and their waste products, a primary trigger for allergies and asthma."
+      },
+      {
+        "icon": "🐾",
+        "heading": "Pet Dander Treatment",
+        "body": "Pet dander embeds deep in carpet fibres. Professional extraction removes far more dander than vacuuming, making a real difference for pet allergy sufferers."
+      },
+      {
+        "icon": "🌿",
+        "heading": "Non-Toxic Products Only",
+        "body": "No harsh chemicals or heavy fragrances that can irritate sensitive airways. Everything Carpet Hero uses is 100% non-toxic and safe for allergy sufferers."
+      },
+      {
+        "icon": "💨",
+        "heading": "Improved Indoor Air Quality",
+        "body": "Clean carpets reduce the amount of allergens that get kicked up into the air when you walk across them. The difference is often noticeable within a few days."
+      }
+    ],
+    "why_carpet_hero": "For allergy sufferers, using non-toxic products isn't optional — harsh chemical residues can make things worse, not better. Adam uses 100% non-toxic solutions, which means no fragrance masking, no synthetic residue, and no chemical irritants left behind in your carpet. Combined with professional-grade hot water extraction that actually removes allergens rather than redistributing them, it's the right approach for sensitive households.",
+    "faq": [
+      {
+        "question": "Will carpet cleaning actually help my allergies?",
+        "answer": "Professional hot water extraction removes dust mites, pet dander, and other allergens from deep in the carpet fibres. Many allergy sufferers notice real improvement within days of a thorough carpet clean, especially if carpets haven't been professionally cleaned in over a year."
+      },
+      {
+        "question": "How often should allergy sufferers clean their carpets?",
+        "answer": "Every 6 months is a good target for households with allergy or asthma sufferers. Homes with pets may benefit from quarterly cleaning of high-traffic areas. Adam can help you figure out a schedule based on your situation."
+      },
+      {
+        "question": "Are your cleaning products safe for someone with chemical sensitivities?",
+        "answer": "Yes. Carpet Hero uses 100% non-toxic, fragrance-free formulations. There are no harsh solvents or synthetic fragrances that could trigger chemical sensitivities. If you have specific concerns, ask Adam when booking."
+      },
+      {
+        "question": "Can professional carpet cleaning remove mould spores?",
+        "answer": "Hot water extraction can remove surface mould spores from carpet fibres. However, if mould has penetrated the carpet backing or subfloor, that's a remediation issue beyond standard carpet cleaning. Adam will advise if he spots signs of that during the job."
+      },
+      {
+        "question": "Is steam cleaning better than low-moisture for allergy removal?",
+        "answer": "For allergy purposes, steam (hot water extraction) generally removes more allergens because the high temperature and deep extraction are more effective against dust mites and embedded dander. That said, Adam will assess your carpet and recommend the best approach for your specific needs."
+      }
+    ],
+    "related_services": [
+      { "slug": "steam-cleaning-carpet-calgary", "name": "Steam Cleaning" },
+      { "slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning" },
+      { "slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal" },
+      { "slug": "odour-removal-carpet-calgary", "name": "Odour Removal" }
+    ]
+  }
+}

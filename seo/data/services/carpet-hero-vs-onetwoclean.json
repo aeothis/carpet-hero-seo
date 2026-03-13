@@ -1,0 +1,66 @@
+{
+  "slug": "carpet-hero-vs-onetwoclean",
+  "type": "comparison",
+  "meta": {
+    "title": "Carpet Hero vs OneTwoClean Calgary | Which Is Better?",
+    "description": "Comparing Carpet Hero and OneTwoClean carpet cleaning in Calgary. Dry time, pricing, owner-operated service vs. crew-based. Call Adam at 403-400-4026.",
+    "keywords": ["Carpet Hero vs OneTwoClean Calgary", "OneTwoClean alternative Calgary", "OneTwoClean Calgary review", "Calgary carpet cleaning comparison"]
+  },
+  "content": {
+    "heading": "Carpet Hero vs OneTwoClean Calgary",
+    "subtitle": "Two Calgary carpet cleaning options compared side by side.",
+    "service_area": "Calgary and surrounding areas",
+    "intro": "OneTwoClean is a Calgary-based cleaning company offering carpet and upholstery services. Carpet Hero is a fully owner-operated carpet cleaning business where Adam Browne personally handles every job. Both operate locally in Calgary, but the business model and what that means for your experience as a customer are different.",
+    "highlights": [
+      {
+        "icon": "👤",
+        "heading": "Owner Operated",
+        "body": "Carpet Hero: Adam is the technician on every job. OneTwoClean: Company with staff — service quality may vary by technician."
+      },
+      {
+        "icon": "⏱️",
+        "heading": "Dry Time",
+        "body": "Carpet Hero: 1-hour dry time with low-moisture cleaning, steam also available. OneTwoClean: Dry time depends on their method and equipment used."
+      },
+      {
+        "icon": "💰",
+        "heading": "Pricing",
+        "body": "Carpet Hero: Starting at $129 for 3 bedrooms. Transparent pricing with no surprise line items. OneTwoClean: Get a direct quote to compare."
+      },
+      {
+        "icon": "🌿",
+        "heading": "Products",
+        "body": "Carpet Hero: 100% non-toxic cleaning products, safe for kids and pets. OneTwoClean: Professional cleaning products — verify formulations with them."
+      }
+    ],
+    "why_carpet_hero": "When you book Carpet Hero, you know Adam is coming. You're not wondering which technician will show up or whether they have the same standards as whoever did the great job last time. Adam backs every clean with a personal money-back guarantee and his own reputation. That level of personal accountability is what owner-operated means in practice.",
+    "faq": [
+      {
+        "question": "Does OneTwoClean offer a money-back guarantee?",
+        "answer": "For OneTwoClean's guarantee policy, check with them directly. Carpet Hero's money-back guarantee is unconditional — if you're not satisfied with the result, Adam comes back to make it right."
+      },
+      {
+        "question": "Which is faster to get an appointment — Carpet Hero or OneTwoClean?",
+        "answer": "Availability changes weekly. Call Adam directly at 403-400-4026 for current availability. You can also book online at carpethero.ca/book-now."
+      },
+      {
+        "question": "Is Carpet Hero more expensive than OneTwoClean?",
+        "answer": "Carpet Hero starts at $129 for up to 3 bedrooms. Pricing for both companies depends on your specific job. The best comparison is to get a quote from each based on your actual square footage."
+      },
+      {
+        "question": "Does Carpet Hero use the same methods as OneTwoClean?",
+        "answer": "Carpet Hero offers both low-moisture (encapsulation) and hot water extraction (steam) cleaning. Adam matches the method to what your carpet needs. Contact OneTwoClean to confirm their available methods."
+      },
+      {
+        "question": "Which company is better for a household with pets?",
+        "answer": "Carpet Hero specializes in pet stain and odour removal using enzyme treatments and 100% non-toxic products. Adam assesses each pet stain situation individually rather than applying a standard treatment regardless of severity."
+      }
+    ],
+    "related_services": [
+      { "slug": "owner-operated-carpet-cleaning-calgary", "name": "Why Owner-Operated Matters" },
+      { "slug": "best-carpet-cleaning-calgary", "name": "Best Carpet Cleaning in Calgary" },
+      { "slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal" },
+      { "slug": "top-rated-carpet-cleaning-calgary", "name": "Top-Rated Carpet Cleaning" }
+    ]
+  }
+}

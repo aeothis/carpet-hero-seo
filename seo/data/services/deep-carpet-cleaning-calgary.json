@@ -1,0 +1,66 @@
+{
+  "slug": "deep-carpet-cleaning-calgary",
+  "type": "service",
+  "meta": {
+    "title": "Deep Carpet Cleaning Calgary | Heavily Soiled & High-Traffic Carpets | Carpet Hero",
+    "description": "Professional deep carpet cleaning in Calgary for heavily soiled carpets and high-traffic areas. Owner-operated by Adam. Starting at $129. Call 403-400-4026.",
+    "keywords": ["deep carpet cleaning Calgary", "heavily soiled carpet cleaning Calgary", "high traffic carpet cleaning Calgary", "thorough carpet cleaning Calgary"]
+  },
+  "content": {
+    "heading": "Deep Carpet Cleaning in Calgary",
+    "subtitle": "For carpets that need more than a surface clean — heavy soiling, high-traffic areas, and long-neglected carpets.",
+    "service_area": "Calgary, Airdrie, Chestermere, Okotoks, and Cochrane",
+    "intro": "Heavily trafficked carpets, rentals that haven't been cleaned in years, and homes with kids and pets all accumulate soil that regular cleaning can't fully address. Carpet Hero's deep cleaning process uses pre-treatment, agitation, and full hot water extraction to pull deeply embedded dirt, bacteria, and contaminants out of carpet fibres — restoring carpets that look past their prime.",
+    "highlights": [
+      {
+        "icon": "🔬",
+        "heading": "Pre-Treatment",
+        "body": "Heavy-duty pre-treatment solution is applied and given time to break down embedded soiling before extraction begins. This step makes the real difference on neglected carpets."
+      },
+      {
+        "icon": "💪",
+        "heading": "High-Traffic Area Focus",
+        "body": "Entrances, hallways, and living room pathways get extra attention. Adam spends more time on problem areas rather than rushing through them."
+      },
+      {
+        "icon": "🌿",
+        "heading": "Non-Toxic Products",
+        "body": "Even the heavy-duty pre-treatment is 100% non-toxic. Effective doesn't have to mean harsh chemicals."
+      },
+      {
+        "icon": "💰",
+        "heading": "Money-Back Guarantee",
+        "body": "If you're not satisfied with the depth of cleaning, Adam comes back. The job isn't complete until the result meets your expectations."
+      }
+    ],
+    "why_carpet_hero": "Deep cleaning takes more time and more product than a standard clean — and that's exactly what Adam provides. Because he's not on a franchise route with 8 jobs booked back-to-back, he can spend the time a heavily soiled carpet actually needs. Pre-treatment, proper dwell time, multiple passes on high-traffic areas. That's the difference between a real deep clean and a rushed service that looks better for about a week.",
+    "faq": [
+      {
+        "question": "What counts as 'deep' carpet cleaning vs. standard cleaning?",
+        "answer": "Deep cleaning involves pre-treatment of heavily soiled areas, longer dwell time for the solution to work, and multiple extraction passes on problem areas. Standard cleaning is suitable for lightly to moderately soiled carpets. Adam will assess your carpet and recommend the right level."
+      },
+      {
+        "question": "Can deep cleaning restore heavily matted carpet fibres?",
+        "answer": "It can significantly improve the appearance of matted carpet by lifting fibres through agitation and extraction. However, very old matting from permanent compression may not fully reverse. Adam will give you an honest assessment before starting."
+      },
+      {
+        "question": "How long does deep carpet cleaning take?",
+        "answer": "Longer than a standard clean. A 3-bedroom home might take 2 to 3 hours depending on the level of soiling. Adam doesn't rush the process — proper dwell time and multiple passes are part of what makes it effective."
+      },
+      {
+        "question": "How often do heavily used carpets need a deep clean?",
+        "answer": "High-traffic areas benefit from a deep clean every 6 to 12 months depending on use. Households with pets or young children may need it more frequently. Adam can advise a maintenance schedule based on your specific situation."
+      },
+      {
+        "question": "Will deep cleaning remove stains that have been there for years?",
+        "answer": "Old stains are more challenging than fresh ones, but professional-grade pre-treatment often pulls up stains that home products haven't touched. Results depend on the stain type, how long it's been set, and whether previous treatments have affected the carpet."
+      }
+    ],
+    "related_services": [
+      { "slug": "steam-cleaning-carpet-calgary", "name": "Steam Cleaning" },
+      { "slug": "stain-removal-carpet-calgary", "name": "Stain Removal" },
+      { "slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal" },
+      { "slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning" }
+    ]
+  }
+}

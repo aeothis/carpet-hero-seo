@@ -1,0 +1,66 @@
+{
+  "slug": "stain-removal-carpet-calgary",
+  "type": "service",
+  "meta": {
+    "title": "Carpet Stain Removal Calgary | Professional Spot & Stain Treatment | Carpet Hero",
+    "description": "Professional carpet stain removal in Calgary for wine, coffee, food, ink, and more. Non-toxic, money-back guarantee. Owner-operated by Adam. Call 403-400-4026.",
+    "keywords": ["carpet stain removal Calgary", "stain treatment carpet Calgary", "wine stain carpet Calgary", "coffee stain carpet removal Calgary"]
+  },
+  "content": {
+    "heading": "Carpet Stain Removal in Calgary",
+    "subtitle": "Professional stain treatment for the spots that home products won't touch.",
+    "service_area": "Calgary, Airdrie, Chestermere, Okotoks, and Cochrane",
+    "intro": "Not all stains respond the same way, and using the wrong product can permanently set a stain or damage carpet fibres. Adam at Carpet Hero identifies the stain type before treating it, using the correct professional-grade solution for the specific substance. From wine and coffee to ink and grease, the right approach makes the difference between a stain that comes out and one that doesn't.",
+    "highlights": [
+      {
+        "icon": "🔍",
+        "heading": "Stain Identification First",
+        "body": "Different stains need different treatments. Adam identifies what you're dealing with before applying any product — the right solution for the right stain."
+      },
+      {
+        "icon": "🌿",
+        "heading": "Non-Toxic Treatments",
+        "body": "Professional-grade stain removal without harsh chemicals. Effective solutions that are safe for kids, pets, and carpet fibres."
+      },
+      {
+        "icon": "⚡",
+        "heading": "Spot Treatment + Full Clean",
+        "body": "Stain treatment is available as part of a full carpet clean or as targeted spot treatment for specific problem areas."
+      },
+      {
+        "icon": "💰",
+        "heading": "Money-Back Guarantee",
+        "body": "If a stain Adam treats comes back, he comes back too. The guarantee covers the quality of the work."
+      }
+    ],
+    "why_carpet_hero": "Store-bought stain removers are formulated to be safe on any carpet, which usually means they're not strong enough to handle serious stains. Adam uses professional-grade stain treatments matched to the specific substance — and his experience across hundreds of Calgary homes means he knows what works on what. If a stain can be removed, Adam is in the best position to remove it.",
+    "faq": [
+      {
+        "question": "What types of stains can you remove?",
+        "answer": "Common stains Adam successfully treats include red wine, coffee, tea, juice, food grease, mud, blood, ink, and makeup. Pet stains are handled with enzyme treatment. Some stains — particularly old dye-based stains or bleach damage — may not be fully reversible, and Adam will tell you that upfront."
+      },
+      {
+        "question": "Can you remove a stain that's been there for months?",
+        "answer": "Older stains are harder than fresh ones, but professional products often succeed where home treatments have failed. The longer a stain has been set, the less predictable the result. Adam will give you an honest assessment before treating."
+      },
+      {
+        "question": "I used a store product on the stain and it didn't work. Can you still treat it?",
+        "answer": "Sometimes, but certain home products can set a stain or leave a residue that makes professional treatment harder. Let Adam know what products you've already used so he can choose the right approach."
+      },
+      {
+        "question": "Is stain removal included in a standard carpet clean?",
+        "answer": "A standard clean includes general spot treatment for visible stains. Heavily set or complex stains may require dedicated treatment as an add-on. Adam will flag anything during the job and discuss it with you before proceeding."
+      },
+      {
+        "question": "Can you do spot treatment without cleaning the whole carpet?",
+        "answer": "Yes. If you have one or two specific problem areas, Adam can do targeted spot treatment without a full clean. Keep in mind that treated spots may look noticeably cleaner than the surrounding carpet — a full clean often makes more sense visually."
+      }
+    ],
+    "related_services": [
+      { "slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal" },
+      { "slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning" },
+      { "slug": "odour-removal-carpet-calgary", "name": "Odour Removal" },
+      { "slug": "steam-cleaning-carpet-calgary", "name": "Steam Cleaning" }
+    ]
+  }
+}

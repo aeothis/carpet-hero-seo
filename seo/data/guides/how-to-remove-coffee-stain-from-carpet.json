@@ -1,0 +1,104 @@
+{
+  "slug": "how-to-remove-coffee-stain-from-carpet",
+  "type": "howto",
+  "meta": {
+    "title": "How to Remove Coffee Stains from Carpet | Carpet Hero Calgary",
+    "description": "Practical steps to remove fresh and dried coffee stains from carpet. Products that work, mistakes to avoid, and when to go pro.",
+    "keywords": ["how to remove coffee stain from carpet", "coffee spill carpet Calgary", "coffee stain removal carpet"]
+  },
+  "content": {
+    "title": "How to Remove Coffee Stains from Carpet",
+    "subtitle": "Fresh spill or dried stain, here's what actually gets it out.",
+    "read_time": "4 min read",
+    "updated_date": "March 2026",
+    "intro": "Coffee stains are among the most common carpet stains and also among the most stubborn if left to dry. The tannins in coffee bond to carpet fibres quickly, and if your coffee had cream or sugar, you're also dealing with proteins and sticky residue. Acting within the first few minutes gives you the best outcome.",
+    "sections": [
+      {
+        "heading": "Why Coffee Stains Are Tricky",
+        "paragraphs": [
+          "Coffee contains tannins, the same compound that makes tea stain mugs brown. These compounds have a natural affinity for fibres and begin setting almost immediately on contact. The darker the roast and the hotter the liquid, the faster the stain sets.",
+          "If your coffee contained milk, cream, or sugar, the stain is more complex. Dairy proteins can cause odour over time, and sugar residue leaves a tacky surface that attracts dirt even after the visible stain appears gone."
+        ],
+        "tip_box": {
+          "label": "Key Insight",
+          "body": "Coffee with cream or sugar needs a cleaner that can handle both the tannin stain and the protein/sugar residue. A dish soap solution works better than plain water in these cases."
+        }
+      },
+      {
+        "heading": "Step-by-Step: Fresh Coffee Spill",
+        "paragraphs": [
+          "Blot the spill immediately with a clean dry cloth or paper towels. Do not rub. Press firmly and work from the outside edge toward the centre. Keep blotting with fresh sections of cloth until you've absorbed as much liquid as possible.",
+          "Mix one tablespoon of liquid dish soap with one tablespoon of white vinegar and two cups of cold water. Apply a small amount to the stain, blot, and rinse with cold water. Repeat until the stain lifts. Finish by blotting dry with a clean cloth."
+        ],
+        "tip_box": null
+      },
+      {
+        "heading": "Dealing with a Dried Coffee Stain",
+        "paragraphs": [
+          "Re-wet the dried stain with a small amount of cold water to soften it, then apply your cleaning solution. Dried coffee is more resistant and may require several rounds of treatment. A commercial stain remover with oxygen-based cleaning agents can help break down the tannin bonds more effectively than soap and water alone.",
+          "Avoid scrubbing aggressively. Scrubbing damages carpet fibres and can spread the stain. Patience and repeated gentle applications work better than force."
+        ],
+        "tip_box": {
+          "label": "Pro Tip",
+          "body": "Let your cleaning solution sit on a dried stain for 5 minutes before blotting. Giving it time to penetrate makes it significantly more effective."
+        }
+      },
+      {
+        "heading": "When to Call a Professional",
+        "paragraphs": [
+          "If the coffee stain covers a large area, has soaked through to the padding, or won't fully lift after a few attempts, professional cleaning is the right call. Commercial extraction equipment can flush the stain compounds out of the carpet backing far more thoroughly than any household method."
+        ],
+        "tip_box": null
+      },
+      {
+        "heading": "Keeping Carpets Looking Good Between Cleanings",
+        "paragraphs": [
+          "Spot-treating stains as they happen keeps your carpet in better shape between professional cleans. But residue from repeated spot treatments can build up and create dull patches that attract more dirt. A professional clean once or twice a year refreshes the whole carpet and removes that buildup.",
+          "In Calgary homes, carpets in high-traffic areas take a beating from foot traffic year-round, especially near entryways where sandy, salty conditions tracked in from outside add to the problem."
+        ],
+        "tip_box": {
+          "label": "Good to Know",
+          "body": "Professional cleaning removes the residue left behind by DIY spot treatments, which can dull your carpet and attract new stains faster than untreated areas."
+        }
+      }
+    ],
+    "cta": {
+      "heading": "Coffee stain won't budge?",
+      "body": "Carpet Hero uses professional-grade stain treatment and extraction equipment to remove what DIY products leave behind. Serving Calgary and surrounding areas.",
+      "button_text": "Book a Cleaning"
+    },
+    "faq": [
+      {
+        "q": "Does club soda remove coffee from carpet?",
+        "a": "Club soda can help dilute a fresh coffee spill, but it is not a true stain remover. It works mainly as a flushing agent. Follow up with a dish soap and vinegar solution for better results."
+      },
+      {
+        "q": "Can old coffee stains be removed from carpet?",
+        "a": "Yes, often. Re-wet the stain with cold water, apply an oxygen-based stain remover, and allow it to sit before blotting. Multiple rounds of treatment are usually needed. Very old or set-in stains may need professional extraction."
+      },
+      {
+        "q": "Will baking soda remove coffee stains?",
+        "a": "Baking soda can absorb moisture and some odour from a coffee spill, but it does not break down tannin stains effectively. Use it as a follow-up to absorb residual moisture, not as your primary cleaner."
+      },
+      {
+        "q": "How much does professional coffee stain removal cost in Calgary?",
+        "a": "Carpet Hero's carpet cleaning starts at $129 for 3 bedrooms, with stain treatment included. Call 403-400-4026 for a quote."
+      },
+      {
+        "q": "Why does my carpet look darker where I cleaned a coffee stain?",
+        "a": "This is usually caused by residue from the cleaning product attracting new dirt, or by the fibres being matted from rubbing. Professional cleaning can remove this residue and restore the carpet's texture."
+      }
+    ],
+    "sidebar_cta": {
+      "heading": "Stubborn stains?",
+      "body": "Carpet Hero tackles coffee, wine, pet stains, and more. Non-toxic, owner-operated, Calgary-wide.",
+      "button_text": "Book Now"
+    },
+    "related_services": [
+      {"slug": "stain-removal-carpet-calgary", "name": "Stain Removal"},
+      {"slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning"},
+      {"slug": "low-moisture-carpet-cleaning-calgary", "name": "Low Moisture Carpet Cleaning"},
+      {"slug": "steam-cleaning-carpet-calgary", "name": "Steam Cleaning"}
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "carpet-cleaning-auburn-bay-calgary",
+  "type": "location",
+  "meta": {
+    "title": "Carpet Cleaning Auburn Bay Calgary | Carpet Hero",
+    "description": "Professional carpet cleaning in Auburn Bay, Mahogany, and Seton. Owner-operated, 1-hour dry time, 100% non-toxic. Starting at $129. Call 403-400-4026.",
+    "keywords": ["carpet cleaning Auburn Bay Calgary", "carpet cleaner Mahogany Calgary", "carpet cleaning Seton Calgary", "carpet cleaning SE lake communities Calgary"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning in Auburn Bay, Mahogany & Seton",
+    "subtitle": "Owner-operated carpet cleaning for SE Calgary's lake and amenity-rich communities.",
+    "service_area": "Auburn Bay, Mahogany, Seton, and surrounding SE Calgary neighbourhoods",
+    "intro": "Auburn Bay, Mahogany, and Seton are among the most popular family communities in SE Calgary, with lake access, amenity centres, and active households that keep carpets working hard year-round. Sand from the lake, pet traffic, and heavy foot traffic through entry areas all end up in the carpet. Carpet Hero's low-moisture and steam cleaning handles all of it, with Adam doing every job personally from $129 for 3 bedrooms.",
+    "highlights": [
+      {"icon": "⏱️", "heading": "1-Hour Dry Time", "body": "Our low-moisture method means your carpets are dry and ready to walk on within the hour. No waiting around in a busy Auburn Bay or Seton household."},
+      {"icon": "🌿", "heading": "100% Non-Toxic", "body": "Safe for kids, pets, and anyone with sensitivities. No harsh chemicals, ever. The right choice for lake-community families with active kids and dogs."},
+      {"icon": "💰", "heading": "Starts at $129", "body": "3 bedrooms cleaned starting at $129. Honest, upfront pricing for Auburn Bay and Mahogany homes."},
+      {"icon": "👤", "heading": "Owner Operated", "body": "Adam personally handles every job in Auburn Bay, Mahogany, and Seton. You always know who is coming to your door."}
+    ],
+    "why_carpet_hero": "Lake communities like Auburn Bay and Mahogany have specific carpet challenges from outdoor living, and Adam approaches each home with that in mind. Every job is done right the first time, and if it is not, the money-back guarantee means there is a remedy without argument.",
+    "faq": [
+      {"q": "Do you clean carpets in Auburn Bay, Mahogany, and Seton?", "a": "Yes. Carpet Hero regularly serves Auburn Bay, Mahogany, and Seton. Book online at carpethero.ca/book-now or call 403-400-4026."},
+      {"q": "We have sandy, lake-tracked grit in our Auburn Bay carpet. Can you clean it?", "a": "Yes. Lake community grit is a common challenge in Auburn Bay and Mahogany. Adam pre-vacuums thoroughly before cleaning to pull out embedded sand and particles before the deep clean begins."},
+      {"q": "How much does carpet cleaning cost in Seton or Auburn Bay?", "a": "3 bedrooms start at $129. The full price for your home is confirmed before work starts, including stairs, extra rooms, or upholstery if needed."},
+      {"q": "We have two large dogs. Can you treat pet odour as part of the clean?", "a": "Yes. Pet odour and stain treatment is available as an add-on to any carpet cleaning visit. Adam will identify affected areas and apply treatment before the main clean for the best result."},
+      {"q": "How long does a typical Auburn Bay home take to clean?", "a": "A 3-bedroom home typically takes 1.5 to 2.5 hours including setup and wrap-up. Dry time is about 1 hour with low-moisture cleaning."}
+    ],
+    "related_services": [
+      {"slug": "carpet-cleaning-se-calgary", "name": "Carpet Cleaning SE Calgary"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal"},
+      {"slug": "upholstery-cleaning-calgary", "name": "Upholstery Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning"}
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "carpet-cleaning-se-calgary",
+  "type": "location",
+  "meta": {
+    "title": "Carpet Cleaning SE Calgary | Carpet Hero",
+    "description": "Professional carpet cleaning in SE Calgary. Owner-operated, 1-hour dry time, 100% non-toxic. Starting at $129. Book online or call 403-400-4026.",
+    "keywords": ["carpet cleaning SE Calgary", "carpet cleaner southeast Calgary", "carpet cleaning Auburn Bay", "carpet cleaning Mahogany", "carpet cleaning McKenzie Towne"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning in SE Calgary",
+    "subtitle": "Professional, owner-operated carpet cleaning serving Southeast Calgary neighbourhoods.",
+    "service_area": "SE Calgary including Auburn Bay, Mahogany, McKenzie Towne, Copperfield, New Brighton, and surrounding areas",
+    "intro": "SE Calgary's newer communities like Auburn Bay, Mahogany, McKenzie Towne, Copperfield, and New Brighton are full of modern homes with young families, and keeping carpets clean is a constant battle. Carpet Hero serves all of SE Calgary with low-moisture and steam cleaning that dries in about an hour and uses only non-toxic products. Adam does every job himself, so the quality is consistent and there are no surprises.",
+    "highlights": [
+      {"icon": "⏱️", "heading": "1-Hour Dry Time", "body": "Our low-moisture method means your carpets are dry and ready to walk on within the hour. No wet carpets, no fans running overnight."},
+      {"icon": "🌿", "heading": "100% Non-Toxic", "body": "Safe for kids, pets, and anyone with sensitivities. No harsh chemicals, ever. The right choice for SE Calgary's many young families."},
+      {"icon": "💰", "heading": "Starts at $129", "body": "3 bedrooms cleaned starting at $129. Clear pricing before we start, no add-ons you did not ask for."},
+      {"icon": "👤", "heading": "Owner Operated", "body": "Adam shows up personally to every job in Auburn Bay, Mahogany, New Brighton, and across SE Calgary. No subcontractors."}
+    ],
+    "why_carpet_hero": "SE Calgary communities like Mahogany and McKenzie Towne are packed with families who need carpet cleaning that is fast, safe, and actually effective. Adam brings a method that checks all three boxes, and every job is backed by a money-back guarantee. If you are not happy, you do not pay.",
+    "faq": [
+      {"q": "Do you clean carpets in Auburn Bay, Mahogany, and Copperfield?", "a": "Yes. Carpet Hero serves all of SE Calgary including Auburn Bay, Mahogany, McKenzie Towne, Copperfield, and New Brighton. If you are unsure whether your address qualifies, call 403-400-4026."},
+      {"q": "How much does carpet cleaning cost in SE Calgary?", "a": "3 bedrooms start at $129. Pricing for additional rooms, stairs, hallways, and upholstery is quoted clearly before work begins."},
+      {"q": "We have lake access in Auburn Bay and our carpets get sandy. Can you help?", "a": "Yes. Sand and grit from lake access is a common issue in Auburn Bay and Mahogany homes. Adam uses a thorough pre-vacuum and deep-clean process that pulls embedded grit out of carpet fibres before the main cleaning begins."},
+      {"q": "Do you move furniture?", "a": "Light furniture like chairs and end tables are moved at no extra charge. For larger pieces like sofas and dressers, please move them before Adam arrives so the cleaning can be as thorough as possible."},
+      {"q": "What is your money-back guarantee?", "a": "If you are not satisfied with the results, Carpet Hero will make it right or refund you. No hassle, no fine print. Adam stands behind every job he does."}
+    ],
+    "related_services": [
+      {"slug": "carpet-cleaning-nw-calgary", "name": "Carpet Cleaning NW Calgary"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal"},
+      {"slug": "upholstery-cleaning-calgary", "name": "Upholstery Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning"}
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "carpet-cleaning-cochrane",
+  "type": "location",
+  "meta": {
+    "title": "Carpet Cleaning Cochrane | Carpet Hero",
+    "description": "Professional carpet cleaning in Cochrane. Owner-operated, 1-hour dry time, 100% non-toxic. Starting at $129. Book online or call 403-400-4026.",
+    "keywords": ["carpet cleaning Cochrane", "carpet cleaner Cochrane AB", "carpet cleaning Heritage Hills Cochrane", "carpet cleaning Riviera Cochrane", "carpet cleaning Sunset Ridge"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning in Cochrane",
+    "subtitle": "Professional, owner-operated carpet cleaning serving Cochrane and surrounding area.",
+    "service_area": "Cochrane including Heritage Hills, Riviera, Heartland, Sunset Ridge, and surrounding areas",
+    "intro": "Cochrane's mountain-foothills setting means homes in Heritage Hills, Riviera, Heartland, and Sunset Ridge deal with extra dirt, gravel, and outdoor debris tracked in from trails and unpaved areas. Carpet Hero's low-moisture and steam cleaning methods are designed to handle real-world carpet conditions, and Adam makes the trip from Calgary to deliver it personally. Jobs start at $129 for 3 bedrooms and every booking is backed by a money-back guarantee.",
+    "highlights": [
+      {"icon": "⏱️", "heading": "1-Hour Dry Time", "body": "Our low-moisture method means your carpets are dry and ready to walk on within the hour. No disruption to your day, especially important in an active outdoor community like Cochrane."},
+      {"icon": "🌿", "heading": "100% Non-Toxic", "body": "Safe for kids, pets, and anyone with sensitivities. No harsh chemicals, ever. Right at home in a community that values the natural environment."},
+      {"icon": "💰", "heading": "Starts at $129", "body": "3 bedrooms cleaned starting at $129. No surprise charges, no vague estimates."},
+      {"icon": "👤", "heading": "Owner Operated", "body": "Adam personally handles every job in Heritage Hills, Sunset Ridge, Heartland, and across Cochrane. You know who is coming."}
+    ],
+    "why_carpet_hero": "Cochrane homes often have more outdoor exposure than typical Calgary suburban homes. Dogs, kids, hiking boots, and foothills grit all find their way into carpet fibres. Adam brings a method that handles all of it, and the money-back guarantee means if the result does not meet expectations, there is a remedy.",
+    "faq": [
+      {"q": "Do you travel to Heritage Hills, Riviera, and Sunset Ridge in Cochrane?", "a": "Yes. Carpet Hero serves Cochrane including Heritage Hills, Riviera, Heartland, and Sunset Ridge. Call 403-400-4026 to book."},
+      {"q": "How much does carpet cleaning cost in Cochrane?", "a": "Carpet cleaning starts at $129 for 3 bedrooms. Any additional pricing for stairs, extra rooms, or upholstery is confirmed before the job starts."},
+      {"q": "Our Cochrane home gets a lot of outdoor dirt tracked in. Can you handle heavy soiling?", "a": "Yes. Heavily soiled carpets are common in Cochrane given the outdoor lifestyle and foothills proximity. Adam uses a pre-treatment and deep-clean process for high-traffic and heavily soiled areas before the main clean."},
+      {"q": "How long will the clean take for a typical Cochrane home?", "a": "A 3-bedroom home typically takes 1.5 to 2.5 hours including setup. Dry time is about 1 hour with low-moisture cleaning."},
+      {"q": "Can you clean carpet and upholstery in the same visit?", "a": "Yes. Upholstery cleaning can be added to any carpet cleaning booking in Cochrane. Adam will quote both together so you get everything done in one appointment."}
+    ],
+    "related_services": [
+      {"slug": "carpet-cleaning-nw-calgary", "name": "Carpet Cleaning NW Calgary"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal"},
+      {"slug": "upholstery-cleaning-calgary", "name": "Upholstery Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning"}
+    ]
+  }
+}

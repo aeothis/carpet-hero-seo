@@ -1,0 +1,35 @@
+{
+  "slug": "carpet-cleaning-tuscany-calgary",
+  "type": "location",
+  "meta": {
+    "title": "Carpet Cleaning Tuscany Calgary | Carpet Hero",
+    "description": "Professional carpet cleaning in Tuscany, Rocky Ridge, and Royal Oak. Owner-operated, 1-hour dry time, 100% non-toxic. Starting at $129. Call 403-400-4026.",
+    "keywords": ["carpet cleaning Tuscany Calgary", "carpet cleaner Rocky Ridge Calgary", "carpet cleaning Royal Oak Calgary", "carpet cleaning NW Calgary hills"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning in Tuscany, Rocky Ridge & Royal Oak",
+    "subtitle": "Owner-operated carpet cleaning for Calgary's northwest ridge communities.",
+    "service_area": "Tuscany, Rocky Ridge, Royal Oak, and surrounding NW Calgary ridge neighbourhoods",
+    "intro": "Tuscany, Rocky Ridge, and Royal Oak are established northwest Calgary communities with large family homes and plenty of carpet throughout. Between kids, dogs, and Alberta winters, carpets in these neighbourhoods take a beating year-round. Carpet Hero serves all three with low-moisture and steam cleaning that genuinely cleans, dries in an hour, and uses nothing toxic. Adam handles every Tuscany, Rocky Ridge, and Royal Oak job himself. Starts at $129 for 3 bedrooms.",
+    "highlights": [
+      {"icon": "⏱️", "heading": "1-Hour Dry Time", "body": "Our low-moisture method means your carpets are dry and ready to walk on within the hour. No chaos at pickup time, no carpets still damp by bedtime."},
+      {"icon": "🌿", "heading": "100% Non-Toxic", "body": "Safe for kids, pets, and anyone with sensitivities. No harsh chemicals, ever. The right call for family homes in Tuscany and Royal Oak."},
+      {"icon": "💰", "heading": "Starts at $129", "body": "3 bedrooms cleaned starting at $129. Transparent pricing for larger homes common in Rocky Ridge and Tuscany."},
+      {"icon": "👤", "heading": "Owner Operated", "body": "Adam personally handles every job in Tuscany, Rocky Ridge, and Royal Oak. You know who is walking through the door."}
+    ],
+    "why_carpet_hero": "Tuscany and Rocky Ridge are full of family homes where the carpets genuinely need professional attention every year or two. Adam brings a reliable, consistent method that the whole neighbourhood can count on. Every job comes with a money-back guarantee, no arguments.",
+    "faq": [
+      {"q": "Do you serve Tuscany, Rocky Ridge, and Royal Oak?", "a": "Yes. These are some of the most frequently served areas in Carpet Hero's NW Calgary territory. Call 403-400-4026 or book at carpethero.ca/book-now."},
+      {"q": "We have a large home in Tuscany with 5 bedrooms and stairs. How is pricing handled?", "a": "Pricing is quoted based on your home's layout before any work begins. Rooms beyond the base 3-bedroom package and stairs are priced clearly so you know the full cost upfront."},
+      {"q": "How often should I have my carpets cleaned in a Tuscany family home?", "a": "For a family home with kids and pets in Tuscany or Rocky Ridge, once a year is a good baseline. High-traffic areas like living rooms and hallways may benefit from more frequent cleaning."},
+      {"q": "Can you remove set-in stains from carpet in Royal Oak?", "a": "Yes. Set-in stains are pre-treated before the main clean. Adam will assess each stain and apply the appropriate treatment. Results depend on the stain type and how long it has been set, but significant improvement is typical."},
+      {"q": "Do you offer a money-back guarantee?", "a": "Yes. Every Carpet Hero job in Tuscany, Rocky Ridge, and Royal Oak is backed by a full money-back guarantee. If you are not satisfied, Adam will make it right or refund you."}
+    ],
+    "related_services": [
+      {"slug": "carpet-cleaning-nw-calgary", "name": "Carpet Cleaning NW Calgary"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal"},
+      {"slug": "upholstery-cleaning-calgary", "name": "Upholstery Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning"}
+    ]
+  }
+}

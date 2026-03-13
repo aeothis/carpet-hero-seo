@@ -1,0 +1,105 @@
+{
+  "slug": "how-often-should-you-clean-carpets",
+  "type": "howto",
+  "meta": {
+    "title": "How Often Should You Clean Carpets? | Carpet Hero Calgary",
+    "description": "Carpet cleaning frequency guide for Calgary households. How pets, kids, allergies, and foot traffic affect how often you need professional cleaning.",
+    "keywords": ["how often should you clean carpets", "carpet cleaning frequency Calgary", "when to professionally clean carpet"]
+  },
+  "content": {
+    "title": "How Often Should You Clean Carpets?",
+    "subtitle": "The honest answer depends on your household. Here's a practical breakdown.",
+    "read_time": "5 min read",
+    "updated_date": "March 2026",
+    "intro": "The standard advice is to professionally clean your carpets once a year. But that is a starting point, not a rule. Your actual cleaning frequency depends on how many people live in your home, whether you have pets or kids, and the specific conditions in your area. Calgary's dusty summers and wet, salty winters put above-average wear on carpets.",
+    "sections": [
+      {
+        "heading": "The Baseline: Once a Year for Most Homes",
+        "paragraphs": [
+          "For a household of one or two adults with no pets and no young children, once a year is generally adequate for professional carpet cleaning. This removes the soil, dust, and allergens that accumulate even in low-traffic homes and that regular vacuuming cannot fully reach.",
+          "The Canadian Lung Association and most carpet manufacturers recommend professional cleaning at least annually to maintain carpet warranties and indoor air quality. In Calgary's dry climate, fine particulate matter settles into carpet fibres quickly and can build up to significant levels between cleanings."
+        ],
+        "tip_box": {
+          "label": "Key Insight",
+          "body": "Vacuuming regularly removes surface debris, but it does not extract the fine particulate matter and allergens that work their way deep into carpet fibres. That requires professional equipment."
+        }
+      },
+      {
+        "heading": "Households with Pets",
+        "paragraphs": [
+          "If you have one or more dogs or cats, professional cleaning every 6 months is a reasonable target. Pets shed dander continuously, track in outdoor contaminants, and have accidents. Dander and fine pet hair embed deep into carpet pile and are a significant allergen source even if you don't have known allergies.",
+          "Homes with multiple large dogs or dogs that spend a lot of time outdoors may benefit from cleaning every 4 to 6 months, especially in high-traffic areas like living rooms and hallways."
+        ],
+        "tip_box": {
+          "label": "Pro Tip",
+          "body": "Pet dander is one of the most common indoor allergen triggers. Even if no one in your home has pet allergies, regular deep cleaning significantly improves indoor air quality."
+        }
+      },
+      {
+        "heading": "Households with Young Children",
+        "paragraphs": [
+          "Young children spend a lot of time on the floor and are also the most likely source of spills, tracked-in dirt, and general mess. Twice-yearly cleaning is recommended for homes with children under 5, and more frequently if you notice visible soiling or persistent odours.",
+          "Children are also more vulnerable to the effects of dust, dander, and chemical residues that accumulate in carpet. Using a cleaner like Carpet Hero that is 100% non-toxic means you don't have to worry about residues left behind after cleaning."
+        ],
+        "tip_box": null
+      },
+      {
+        "heading": "Allergy and Asthma Households",
+        "paragraphs": [
+          "If anyone in your home has allergies, asthma, or respiratory sensitivities, more frequent carpet cleaning makes a meaningful difference. Carpets trap dust mites, pollen, pet dander, and mould spores. A professional clean every 3 to 6 months can reduce allergen levels noticeably.",
+          "Hard flooring is generally easier to keep allergen-free, but if carpet is part of your home, keeping it clean is more effective than removing it in most cases."
+        ],
+        "tip_box": {
+          "label": "Good to Know",
+          "body": "Carpet Hero uses 100% non-toxic cleaning solutions, which matters especially for allergy households where chemical sensitivity is a concern."
+        }
+      },
+      {
+        "heading": "High-Traffic Areas vs. Bedrooms",
+        "paragraphs": [
+          "Not all carpeted areas need cleaning at the same frequency. Living rooms, hallways, and entryways see far more foot traffic than bedrooms. It is worth focusing more frequent professional attention on high-traffic areas while bedrooms may only need cleaning once a year.",
+          "Stair carpets are particularly hard-wearing and often show wear and soiling faster than flat areas. In Calgary homes, the entryway and hallways leading from the garage or back door typically accumulate the most salt, sand, and outdoor contaminants."
+        ],
+        "tip_box": null
+      }
+    ],
+    "cta": {
+      "heading": "Ready to schedule your clean?",
+      "body": "Carpet Hero offers professional carpet cleaning starting at $129 for 3 bedrooms. Owner-operated, non-toxic, 1-hour dry time. Serving Calgary and surrounding areas.",
+      "button_text": "Book a Cleaning"
+    },
+    "faq": [
+      {
+        "q": "How often should you vacuum carpet?",
+        "a": "High-traffic areas benefit from vacuuming 2 to 3 times per week. Bedrooms and lower-traffic areas can be vacuumed weekly. Regular vacuuming removes surface debris and slows the rate at which soil works its way into the carpet pile."
+      },
+      {
+        "q": "Does cleaning carpet too often damage it?",
+        "a": "Professional cleaning by a reputable service does not damage carpet. In fact, allowing soil to build up is more damaging than frequent cleaning. Abrasive particles in soil cut fibres over time, causing premature wear. The key is using appropriate methods for your carpet type."
+      },
+      {
+        "q": "How often should I clean carpet with pets in Calgary?",
+        "a": "Every 6 months is a good target for most pet households in Calgary. Calgary's dry climate means pet dander circulates readily through the air and settles into carpet fibres. More frequent cleaning may be needed for multiple pets or large dogs."
+      },
+      {
+        "q": "How do I know when my carpet needs cleaning?",
+        "a": "Common signs include visible dullness or discolouration, persistent odours, an increase in allergy symptoms among household members, or carpet that feels slightly tacky or rough. Carpet often looks less dirty than it actually is because soil distributes evenly across fibres."
+      },
+      {
+        "q": "How much does annual carpet cleaning cost in Calgary?",
+        "a": "Carpet Hero's carpet cleaning starts at $129 for 3 bedrooms. Call 403-400-4026 to get an accurate quote for your home's specific layout and conditions."
+      }
+    ],
+    "sidebar_cta": {
+      "heading": "Time for a clean?",
+      "body": "Carpet Hero provides professional cleaning for Calgary homes. Non-toxic, 1-hour dry time, money-back guarantee.",
+      "button_text": "Book Now"
+    },
+    "related_services": [
+      {"slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Carpet Cleaning Calgary"},
+      {"slug": "carpet-cleaning-for-allergies-calgary", "name": "Carpet Cleaning for Allergies"},
+      {"slug": "low-moisture-carpet-cleaning-calgary", "name": "Low Moisture Carpet Cleaning"}
+    ]
+  }
+}

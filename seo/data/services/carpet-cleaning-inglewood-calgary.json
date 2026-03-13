@@ -1,0 +1,35 @@
+{
+  "slug": "carpet-cleaning-inglewood-calgary",
+  "type": "location",
+  "meta": {
+    "title": "Carpet Cleaning Inglewood Calgary | Carpet Hero",
+    "description": "Professional carpet cleaning in Inglewood, Ramsay, and Crossroads. Owner-operated, 1-hour dry time, 100% non-toxic. Starting at $129. Call 403-400-4026.",
+    "keywords": ["carpet cleaning Inglewood Calgary", "carpet cleaner Ramsay Calgary", "carpet cleaning Crossroads Calgary", "historic inner city carpet cleaning Calgary"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning in Inglewood, Ramsay & Crossroads",
+    "subtitle": "Owner-operated carpet cleaning for Calgary's historic east inner-city communities.",
+    "service_area": "Inglewood, Ramsay, Crossroads, and surrounding inner-city SE Calgary neighbourhoods",
+    "intro": "Inglewood, Ramsay, and Crossroads sit at the east edge of Calgary's inner city, a pocket of heritage homes, converted lofts, and newer infills that keeps on evolving. Carpet in these homes runs the full spectrum from original hardwood-era broadloom to fresh pile in a recent rebuild. Carpet Hero serves all of it with a hands-on, owner-operated approach: Adam cleans every job himself, uses only non-toxic products, and has carpets dry in about an hour. Pricing starts at $129 for 3 bedrooms.",
+    "highlights": [
+      {"icon": "⏱️", "heading": "1-Hour Dry Time", "body": "Our low-moisture method means your carpets are dry and ready to walk on within the hour. Minimal disruption whether you are in an Inglewood loft or a Ramsay bungalow."},
+      {"icon": "🌿", "heading": "100% Non-Toxic", "body": "Safe for kids, pets, and anyone with sensitivities. No harsh chemicals, ever. Important in heritage homes where old materials and poor ventilation can amplify chemical exposure."},
+      {"icon": "💰", "heading": "Starts at $129", "body": "3 bedrooms cleaned starting at $129. Upfront pricing for every Inglewood, Ramsay, and Crossroads home before a drop of water touches the carpet."},
+      {"icon": "👤", "heading": "Owner Operated", "body": "Adam personally handles every job in Inglewood, Ramsay, and Crossroads. No franchise crew, no subcontractor. You deal directly with the owner."}
+    ],
+    "why_carpet_hero": "Inglewood has a strong sense of community and local pride, and the businesses that thrive here earn their reputation one job at a time. Adam runs Carpet Hero that way, doing every job himself and standing behind every result with a money-back guarantee. Ramsay and Crossroads customers get the same personal standard.",
+    "faq": [
+      {"q": "Do you clean carpets in Inglewood, Ramsay, and Crossroads?", "a": "Yes. Carpet Hero serves Inglewood, Ramsay, and Crossroads. Call 403-400-4026 or book at carpethero.ca/book-now to check availability."},
+      {"q": "I have a heritage home in Inglewood with older carpet. Are there any risks to cleaning it?", "a": "Adam assesses the carpet before choosing a cleaning method. For older or more delicate carpet common in Inglewood heritage homes, low-moisture cleaning is typically the right choice as it is gentler and avoids over-wetting."},
+      {"q": "How much does carpet cleaning cost in Ramsay?", "a": "Cleaning starts at $129 for 3 bedrooms. For a smaller Ramsay home or a heritage bungalow with fewer rooms, the price may be lower. Adam quotes the full amount before any work begins."},
+      {"q": "Can you clean carpet in a Crossroads loft or converted space?", "a": "Yes. Loft and converted space cleaning is something Adam handles regularly in the inner city. Layout and access are discussed when booking so the visit runs smoothly."},
+      {"q": "Do you offer move-out carpet cleaning in Inglewood?", "a": "Yes. Move-out cleaning is one of the most common requests in Inglewood and Ramsay, where rental turnover in older homes is frequent. Book online at carpethero.ca/book-now or call 403-400-4026."}
+    ],
+    "related_services": [
+      {"slug": "carpet-cleaning-se-calgary", "name": "Carpet Cleaning SE Calgary"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal"},
+      {"slug": "upholstery-cleaning-calgary", "name": "Upholstery Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning"}
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guides.carpethero.ca/sitemap.xml

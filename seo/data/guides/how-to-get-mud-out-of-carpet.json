@@ -1,0 +1,104 @@
+{
+  "slug": "how-to-get-mud-out-of-carpet",
+  "type": "howto",
+  "meta": {
+    "title": "How to Get Mud Out of Carpet | Carpet Hero Calgary",
+    "description": "The right way to remove mud and dirt from carpet. Why you should let it dry first, plus step-by-step instructions for a clean result.",
+    "keywords": ["how to get mud out of carpet", "mud stain carpet removal", "dirt carpet cleaning Calgary"]
+  },
+  "content": {
+    "title": "How to Get Mud Out of Carpet",
+    "subtitle": "Counter-intuitive advice: let it dry first. Here's the full method.",
+    "read_time": "4 min read",
+    "updated_date": "March 2026",
+    "intro": "When mud hits the carpet, the instinct is to clean it up immediately. In this case, that instinct works against you. Wet mud spreads and grinds into fibres much more easily than dry mud. Letting it dry completely before you touch it is the single most important step in mud removal.",
+    "sections": [
+      {
+        "heading": "Why You Should Let Mud Dry First",
+        "paragraphs": [
+          "Wet mud is essentially liquid soil. When you try to wipe or blot it while it's wet, you're spreading it across more carpet fibres and pushing it deeper into the pile. The water in the mud also carries the dirt with it as it wicks downward.",
+          "Once the mud dries, it becomes a solid that can be broken up and lifted out of the carpet with vacuuming. You're no longer fighting a spreading liquid. In Calgary, where muddy conditions are common in spring and during Chinook thaws, this situation comes up regularly in entryways and hallways."
+        ],
+        "tip_box": {
+          "label": "Key Insight",
+          "body": "Let mud dry completely before you do anything. Attempting to clean wet mud spreads it further and grinds it deeper into carpet fibres."
+        }
+      },
+      {
+        "heading": "Step-by-Step: Removing Dried Mud",
+        "paragraphs": [
+          "Once the mud is fully dry, use a stiff brush or the edge of a spoon to break up and loosen the dried clumps. Work gently and avoid pressing down. Then vacuum the area thoroughly, going over it several times from different directions to lift as much of the loosened material as possible.",
+          "After vacuuming, assess what remains. There will likely be a soil-coloured stain left in the fibres. Mix one tablespoon of dish soap with two cups of cold water. Apply the solution to the stain, blot with a clean cloth, and rinse with cold water. Repeat until the stain is gone."
+        ],
+        "tip_box": null
+      },
+      {
+        "heading": "Dealing with Sandy or Salty Mud",
+        "paragraphs": [
+          "In Calgary, the mud tracked in during winter and spring often contains road salt and fine sand. Salt can bleach or discolour some carpet fibres if it sits for too long, and fine sand is abrasive when walked on. Once dry, vacuum thoroughly before treating with any liquid solution.",
+          "Salt residue may need a bit of cold water to dissolve before blotting. Do not use warm or hot water, as heat can set any accompanying stains."
+        ],
+        "tip_box": {
+          "label": "Pro Tip",
+          "body": "Road salt tracked in on Calgary winters can leave white residue on carpet. A damp cloth with cold water blotted over the area lifts most of it. Avoid heat."
+        }
+      },
+      {
+        "heading": "When to Call a Professional",
+        "paragraphs": [
+          "If the mud stain is large, covers a high-traffic area, or has left persistent discolouration after your DIY treatment, professional cleaning is the most reliable solution. Professional extraction flushes the soil particles out of the carpet backing. This matters especially for entryways and hallways where ground-in dirt accumulates over time."
+        ],
+        "tip_box": null
+      },
+      {
+        "heading": "Reducing Mud Tracking in Calgary Homes",
+        "paragraphs": [
+          "Good entrance mats on both sides of the door trap a lot of soil before it reaches your carpet. Asking people to remove footwear at the door helps significantly in Calgary's wet spring and winter seasons.",
+          "Even with good prevention habits, entryway carpet in Calgary homes typically needs professional cleaning more frequently than other areas, usually at least once a year, to remove the fine particulate matter that works its way deep into the pile."
+        ],
+        "tip_box": {
+          "label": "Good to Know",
+          "body": "High-quality entrance mats can trap up to 80% of soil before it reaches your carpet. Replace or clean them regularly so they stay effective."
+        }
+      }
+    ],
+    "cta": {
+      "heading": "Mud season got your carpets?",
+      "body": "Carpet Hero provides deep cleaning that removes ground-in dirt and soil from carpet fibres and backing. Serving Calgary and surrounding areas.",
+      "button_text": "Book a Cleaning"
+    },
+    "faq": [
+      {
+        "q": "Should I clean mud off carpet while it's still wet?",
+        "a": "No. Letting mud dry first is almost always the better approach. Wet mud spreads easily and pushes deeper into fibres. Dried mud can be vacuumed up in solid form before you treat any remaining stain."
+      },
+      {
+        "q": "How do I get dried mud out of thick carpet?",
+        "a": "Use a stiff brush to break up the dried mud and loosen it from the fibres, then vacuum thoroughly. Repeat the vacuuming a few times from different directions. Treat any remaining stain with a dish soap and water solution."
+      },
+      {
+        "q": "Will mud stains come out of carpet permanently?",
+        "a": "Most mud stains come out completely if treated properly. The key is drying first, vacuuming before adding any liquid, and using a gentle cleaner. Deep stains in carpet backing may need professional extraction."
+      },
+      {
+        "q": "How do I remove road salt stains from carpet in Calgary?",
+        "a": "Let the area dry, then vacuum up the loose salt. Dampen a cloth with cold water and blot the white residue. Repeat as needed. For larger areas or persistent staining, professional cleaning removes the salt residue from the backing as well."
+      },
+      {
+        "q": "How much does carpet cleaning cost in Calgary?",
+        "a": "Carpet Hero's cleaning starts at $129 for 3 bedrooms. Call 403-400-4026 for a quote based on your home's size and conditions."
+      }
+    ],
+    "sidebar_cta": {
+      "heading": "Deep cleaning for dirty carpets",
+      "body": "Carpet Hero removes ground-in dirt, sand, and salt from Calgary carpets. Owner-operated, non-toxic, 1-hour dry time.",
+      "button_text": "Book Now"
+    },
+    "related_services": [
+      {"slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning"},
+      {"slug": "stain-removal-carpet-calgary", "name": "Stain Removal"},
+      {"slug": "low-moisture-carpet-cleaning-calgary", "name": "Low Moisture Carpet Cleaning"},
+      {"slug": "steam-cleaning-carpet-calgary", "name": "Steam Cleaning"}
+    ]
+  }
+}

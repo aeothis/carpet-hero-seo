@@ -1,0 +1,35 @@
+{
+  "slug": "carpet-cleaning-nw-calgary",
+  "type": "location",
+  "meta": {
+    "title": "Carpet Cleaning NW Calgary | Carpet Hero",
+    "description": "Professional carpet cleaning in NW Calgary. Owner-operated, 1-hour dry time, 100% non-toxic. Starting at $129. Book online or call 403-400-4026.",
+    "keywords": ["carpet cleaning NW Calgary", "carpet cleaner northwest Calgary", "carpet cleaning Tuscany Calgary", "carpet cleaning Sage Hill", "carpet cleaning Royal Oak"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning in NW Calgary",
+    "subtitle": "Professional, owner-operated carpet cleaning serving Northwest Calgary neighbourhoods.",
+    "service_area": "NW Calgary including Tuscany, Sage Hill, Royal Oak, Ranchlands, Scenic Acres, Silver Springs, and surrounding areas",
+    "intro": "Northwest Calgary neighbourhoods like Tuscany, Sage Hill, Royal Oak, Ranchlands, Scenic Acres, and Silver Springs are full of family homes where clean carpets actually matter. Carpet Hero serves all of NW Calgary with low-moisture and steam cleaning that gets the job done right, dries in about an hour, and uses zero harsh chemicals. Adam handles every booking personally, so you know exactly who is showing up at your door.",
+    "highlights": [
+      {"icon": "⏱️", "heading": "1-Hour Dry Time", "body": "Our low-moisture method means your carpets are dry and ready to walk on within the hour. No wet carpets overnight, no disruption to your day."},
+      {"icon": "🌿", "heading": "100% Non-Toxic", "body": "Safe for kids, pets, and anyone with sensitivities. No harsh chemicals, ever. Perfect for the busy family homes throughout NW Calgary."},
+      {"icon": "💰", "heading": "Starts at $129", "body": "3 bedrooms cleaned starting at $129. Honest pricing, no surprise fees. We tell you the price before we start."},
+      {"icon": "👤", "heading": "Owner Operated", "body": "Adam shows up personally to every job in Tuscany, Silver Springs, Royal Oak, and everywhere else in NW Calgary. No subcontractors, no surprises."}
+    ],
+    "why_carpet_hero": "Adam lives and works in Calgary, and NW communities like Tuscany and Silver Springs are neighbourhoods he knows well. When you book with Carpet Hero, you get Adam at your door, not a rotating crew of subcontractors. The money-back guarantee means if the result is not what you expected, you do not pay.",
+    "faq": [
+      {"q": "Do you serve Tuscany, Sage Hill, and Silver Springs?", "a": "Yes. Carpet Hero covers all of NW Calgary including Tuscany, Sage Hill, Royal Oak, Ranchlands, Scenic Acres, and Silver Springs. If you are unsure whether your street is in the service area, call 403-400-4026 and Adam will confirm."},
+      {"q": "How much does carpet cleaning cost in NW Calgary?", "a": "Carpet cleaning starts at $129 for 3 bedrooms. Larger homes, extra rooms, stairs, and upholstery are priced clearly before any work begins. No hidden fees."},
+      {"q": "How long will my carpets take to dry after cleaning?", "a": "With our low-moisture cleaning method, most carpets are dry within 1 hour. Steam cleaning jobs may take slightly longer depending on carpet thickness, but we always aim to have you back on the carpet the same day."},
+      {"q": "Do you move furniture before cleaning?", "a": "Adam will move light furniture such as chairs and small tables at no extra charge. For large, heavy items like beds and dressers, we ask that you clear the area beforehand so we can focus on delivering a thorough clean."},
+      {"q": "Are your products safe for pets and children?", "a": "Yes. Every product Carpet Hero uses is 100% non-toxic and safe for kids and pets. This is especially important in family-heavy neighbourhoods like Royal Oak and Sage Hill, where little ones and animals are always around."}
+    ],
+    "related_services": [
+      {"slug": "carpet-cleaning-sw-calgary", "name": "Carpet Cleaning SW Calgary"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal"},
+      {"slug": "upholstery-cleaning-calgary", "name": "Upholstery Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning"}
+    ]
+  }
+}

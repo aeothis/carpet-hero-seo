@@ -1,0 +1,35 @@
+{
+  "slug": "carpet-cleaning-sage-hill-calgary",
+  "type": "location",
+  "meta": {
+    "title": "Carpet Cleaning Sage Hill Calgary | Carpet Hero",
+    "description": "Professional carpet cleaning in Sage Hill, Kincora, and Nolan Hill. Owner-operated, 1-hour dry time, 100% non-toxic. Starting at $129. Call 403-400-4026.",
+    "keywords": ["carpet cleaning Sage Hill Calgary", "carpet cleaner Kincora Calgary", "carpet cleaning Nolan Hill Calgary", "carpet cleaning north Calgary NW"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning in Sage Hill, Kincora & Nolan Hill",
+    "subtitle": "Owner-operated carpet cleaning for Calgary's growing north-northwest communities.",
+    "service_area": "Sage Hill, Kincora, Nolan Hill, and surrounding NW Calgary neighbourhoods",
+    "intro": "Sage Hill, Kincora, and Nolan Hill are among the newer growing communities in northwest Calgary, and the homes here are modern, larger format, and often full of carpet throughout multiple floors. Carpet Hero serves all three neighbourhoods with a low-moisture and steam cleaning approach that handles new carpet and lived-in carpet equally well. Adam does every job personally. Starts at $129 for 3 bedrooms.",
+    "highlights": [
+      {"icon": "⏱️", "heading": "1-Hour Dry Time", "body": "Our low-moisture method means your carpets are dry and ready to walk on within the hour. Great for the busy households common in Sage Hill and Kincora."},
+      {"icon": "🌿", "heading": "100% Non-Toxic", "body": "Safe for kids, pets, and anyone with sensitivities. No harsh chemicals, ever."},
+      {"icon": "💰", "heading": "Starts at $129", "body": "3 bedrooms cleaned starting at $129. Transparent pricing before any work begins, including multi-level homes in Nolan Hill."},
+      {"icon": "👤", "heading": "Owner Operated", "body": "Adam personally handles every job in Sage Hill, Kincora, and Nolan Hill. No franchise techs, no guessing who is coming."}
+    ],
+    "why_carpet_hero": "These growing northwest communities attract young families who are building their homes and want to protect what they have invested in. Adam treats every job in Sage Hill, Kincora, and Nolan Hill with the care that reflects that. The money-back guarantee is on every booking.",
+    "faq": [
+      {"q": "Do you clean carpets in Sage Hill, Kincora, and Nolan Hill?", "a": "Yes. Carpet Hero covers all three communities. Call 403-400-4026 or book online at carpethero.ca/book-now."},
+      {"q": "My Nolan Hill home has carpet on 3 floors. How is pricing handled?", "a": "Multi-level homes are priced by room count and any stairs. Adam will quote the full price for your home before starting so you know exactly what you are paying."},
+      {"q": "How much does carpet cleaning cost in Sage Hill?", "a": "Cleaning starts at $129 for 3 bedrooms. Additional rooms and stairs are priced clearly upfront."},
+      {"q": "How soon can I walk on my carpets after cleaning?", "a": "With low-moisture cleaning, carpets in Sage Hill and Kincora homes are typically ready to walk on within 1 hour. Steam-cleaned areas may take a bit longer."},
+      {"q": "Do you offer pet stain removal in Kincora?", "a": "Yes. Pet stain and odour treatment is available as an add-on to any carpet cleaning job in Kincora. Adam treats the stained areas before the main clean for the best possible result."}
+    ],
+    "related_services": [
+      {"slug": "carpet-cleaning-nw-calgary", "name": "Carpet Cleaning NW Calgary"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal"},
+      {"slug": "upholstery-cleaning-calgary", "name": "Upholstery Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning"}
+    ]
+  }
+}

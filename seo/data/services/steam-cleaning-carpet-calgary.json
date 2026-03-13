@@ -1,0 +1,66 @@
+{
+  "slug": "steam-cleaning-carpet-calgary",
+  "type": "service",
+  "meta": {
+    "title": "Steam Cleaning Carpet Calgary | Hot Water Extraction | Carpet Hero",
+    "description": "Professional steam carpet cleaning (hot water extraction) in Calgary. Deep sanitizing clean, non-toxic. Owner-operated by Adam. Starting at $129. Call 403-400-4026.",
+    "keywords": ["steam cleaning carpet Calgary", "hot water extraction carpet Calgary", "deep steam clean carpet Calgary", "carpet steam cleaner Calgary"]
+  },
+  "content": {
+    "heading": "Steam Carpet Cleaning in Calgary",
+    "subtitle": "Hot water extraction done right — deep cleaning that sanitizes fibres and removes what vacuuming can't touch.",
+    "service_area": "Calgary, Airdrie, Chestermere, Okotoks, and Cochrane",
+    "intro": "Steam cleaning, or hot water extraction, is the most thorough carpet cleaning method available. Hot water is injected deep into the carpet fibres under pressure, loosening dirt, bacteria, and allergens, then extracted along with the contaminated water. Carpet Hero uses professional-grade equipment to deliver the kind of clean that rental machines and low-grade services can't match.",
+    "highlights": [
+      {
+        "icon": "🌡️",
+        "heading": "Hot Water Extraction",
+        "body": "High-temperature water breaks down oils, grease, and ground-in soil at the fibre level. It's the deepest clean possible for most carpet types."
+      },
+      {
+        "icon": "🦠",
+        "heading": "Sanitizing Clean",
+        "body": "Steam cleaning kills bacteria and dust mites, making it the recommended method for households with allergy sufferers or young children."
+      },
+      {
+        "icon": "🌿",
+        "heading": "Non-Toxic Products",
+        "body": "Carpet Hero uses 100% non-toxic pre-treatment solutions. No harsh chemicals, no residue, safe for the whole family."
+      },
+      {
+        "icon": "💰",
+        "heading": "Professional Grade Results",
+        "body": "Professional equipment extracts far more moisture and dirt than rental machines, which means better results and shorter dry times than DIY steam cleaning."
+      }
+    ],
+    "why_carpet_hero": "Many Calgary cleaners use underpowered equipment that leaves carpets wet for 24 hours or more. Adam uses professional-grade extraction equipment that removes more moisture, reducing dry time significantly compared to both rental machines and many franchise cleaners. And because he's owner-operated, he moves furniture, pre-treats stains, and takes the time to do each room properly.",
+    "faq": [
+      {
+        "question": "How long does carpet steam cleaning take to dry?",
+        "answer": "With professional extraction equipment, most carpets are dry within 4 to 6 hours. Opening windows or running fans speeds this up. This is faster than typical franchise results because Adam's equipment extracts more moisture per pass."
+      },
+      {
+        "question": "Is steam cleaning better than dry cleaning for carpets?",
+        "answer": "For heavily soiled carpets or sanitizing purposes, steam cleaning is more thorough. For lighter maintenance cleaning or high-traffic areas that need to be back in use quickly, low-moisture cleaning is often the better choice. Adam offers both and will recommend the right method for your situation."
+      },
+      {
+        "question": "Can steam cleaning damage my carpet?",
+        "answer": "Not when done correctly. The risk comes from overwetting — using too much water and not extracting it properly. Adam uses professional equipment calibrated to the right water volume and pressure for each carpet type."
+      },
+      {
+        "question": "How often should I steam clean my carpets?",
+        "answer": "Most households benefit from a full steam clean once a year. Homes with pets, children, or allergy sufferers may want it every 6 months. High-traffic areas like hallways may need more frequent attention."
+      },
+      {
+        "question": "Is steam cleaning effective on pet stains?",
+        "answer": "Steam cleaning removes stains and surface odours effectively. For deep-set pet urine that has soaked into the backing, Adam combines enzyme treatment with steam extraction for the best result."
+      }
+    ],
+    "related_services": [
+      { "slug": "low-moisture-carpet-cleaning-calgary", "name": "Low-Moisture Cleaning" },
+      { "slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning" },
+      { "slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal" },
+      { "slug": "carpet-cleaning-for-allergies-calgary", "name": "Allergy Carpet Cleaning" }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "how-to-get-blood-out-of-carpet",
+  "type": "howto",
+  "meta": {
+    "title": "How to Get Blood Out of Carpet | Carpet Hero Calgary",
+    "description": "Effective methods for removing blood stains from carpet. Cold water is critical. Step-by-step guide plus what to do for dried blood.",
+    "keywords": ["how to get blood out of carpet", "blood stain carpet removal", "remove dried blood carpet"]
+  },
+  "content": {
+    "title": "How to Get Blood Out of Carpet",
+    "subtitle": "The most important rule: cold water only. Here's the full method.",
+    "read_time": "4 min read",
+    "updated_date": "March 2026",
+    "intro": "Blood stains can look alarming, but they are often fully removable if you act quickly and follow one critical rule: never use warm or hot water. Heat causes the proteins in blood to coagulate and bond permanently to carpet fibres. Cold water is essential at every step.",
+    "sections": [
+      {
+        "heading": "Why Cold Water Is Non-Negotiable",
+        "paragraphs": [
+          "Blood is a protein-based stain. Proteins denature and set when exposed to heat, binding tightly to fibres in a way that is very difficult to reverse. This is why hot water extraction, which works well for many stains, can actually make a blood stain permanent if applied before the stain is fully removed.",
+          "Always use cold water, cold cleaning solutions, and cold rinse water throughout the entire cleaning process. This rule applies to fresh and dried blood alike."
+        ],
+        "tip_box": {
+          "label": "Key Insight",
+          "body": "Never use warm or hot water on a blood stain. Heat sets protein stains permanently. Use cold water at every stage, including when rinsing."
+        }
+      },
+      {
+        "heading": "Step-by-Step: Fresh Blood Stain",
+        "paragraphs": [
+          "Blot the fresh blood with a clean dry cloth. Press firmly and work from the outside edge inward. Avoid rubbing. Blot until you've removed as much blood as possible, changing to a fresh area of cloth each time.",
+          "Apply cold water sparingly and blot again. Then mix one tablespoon of dish soap with two cups of cold water and apply the solution to the stain. Blot, rinse with cold water, and repeat until the stain is cleared. For stubborn spots, a small amount of hydrogen peroxide (3%) can help lift the stain from lighter-coloured carpet. Always test in a hidden area first."
+        ],
+        "tip_box": null
+      },
+      {
+        "heading": "Removing Dried Blood from Carpet",
+        "paragraphs": [
+          "Dried blood is more difficult but still often treatable. Start by gently scraping up any dried surface material with the edge of a spoon. Then apply cold water to re-hydrate the stain and begin blotting. Allow the water to sit on the stain for a minute before blotting, as this softens the dried proteins.",
+          "An enzymatic cleaner designed for protein stains can be very effective on dried blood. These products break down the protein structure. Apply according to directions, allow the dwell time specified, and blot clean."
+        ],
+        "tip_box": {
+          "label": "Pro Tip",
+          "body": "Enzymatic cleaners, the same type used for pet urine, work well on dried blood because blood is also protein-based. Look for products labelled for protein stains."
+        }
+      },
+      {
+        "heading": "When to Call a Professional",
+        "paragraphs": [
+          "Large blood stains, stains that have soaked into the carpet backing, or stains that have set from previous hot water treatment may require professional attention. A professional cleaner can use specialized protein-dissolving solutions and cold water extraction to address stains that DIY methods haven't fully resolved."
+        ],
+        "tip_box": null
+      },
+      {
+        "heading": "After the Stain Is Removed",
+        "paragraphs": [
+          "Once you've cleared the stain, blot the area dry with clean towels and allow the carpet to air dry completely. Place a fan nearby to speed up drying if needed. Avoid walking heavily on the area until it is fully dry, as wet carpet fibres are more susceptible to re-soiling.",
+          "If you're concerned about complete sanitation of the area, particularly for a larger stain, professional steam cleaning with appropriate sanitizing agents is the most thorough option."
+        ],
+        "tip_box": {
+          "label": "Good to Know",
+          "body": "Carpet Hero's cleaning process can include sanitizing treatments for areas that need thorough cleaning beyond stain removal alone."
+        }
+      }
+    ],
+    "cta": {
+      "heading": "Need professional stain treatment?",
+      "body": "Carpet Hero removes stubborn and set-in stains using professional solutions and equipment. Non-toxic and owner-operated. Serving Calgary and surrounding areas.",
+      "button_text": "Book a Cleaning"
+    },
+    "faq": [
+      {
+        "q": "Does hydrogen peroxide remove blood from carpet?",
+        "a": "Yes, 3% hydrogen peroxide is effective on blood stains, particularly on light-coloured carpet. It works by oxidizing the protein stain. However, it carries a bleaching risk on darker or coloured carpet, so always test in a hidden spot first."
+      },
+      {
+        "q": "Can salt remove blood from carpet?",
+        "a": "A paste of cold water and salt can help draw moisture out of a fresh blood stain. Apply it, let it sit briefly, then scrape and blot away. It is most useful as an early step for fresh stains rather than a complete solution."
+      },
+      {
+        "q": "Will baking soda remove blood stains?",
+        "a": "Baking soda mixed with cold water into a paste can help with fresh blood stains. Apply it, let it sit for 30 minutes, then scrape up and blot clean. It is more useful as a mild abrasive to lift surface staining than as a deep cleaner."
+      },
+      {
+        "q": "How do I remove dried blood from carpet without hydrogen peroxide?",
+        "a": "Re-wet the stain with cold water to soften it, then apply an enzymatic cleaner or a dish soap and cold water solution. Allow the product to dwell for a few minutes before blotting. Repeat as needed."
+      },
+      {
+        "q": "How much does professional carpet stain removal cost in Calgary?",
+        "a": "Carpet Hero's carpet cleaning starts at $129 for 3 bedrooms, with stain treatment included. Call 403-400-4026 for a quote."
+      }
+    ],
+    "sidebar_cta": {
+      "heading": "Stain won't come out?",
+      "body": "Carpet Hero handles tough protein and set-in stains. Non-toxic, owner-operated, Calgary area.",
+      "button_text": "Book Now"
+    },
+    "related_services": [
+      {"slug": "stain-removal-carpet-calgary", "name": "Stain Removal"},
+      {"slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning"},
+      {"slug": "steam-cleaning-carpet-calgary", "name": "Steam Cleaning"},
+      {"slug": "low-moisture-carpet-cleaning-calgary", "name": "Low Moisture Carpet Cleaning"}
+    ]
+  }
+}

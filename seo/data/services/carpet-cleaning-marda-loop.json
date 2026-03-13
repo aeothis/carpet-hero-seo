@@ -1,0 +1,35 @@
+{
+  "slug": "carpet-cleaning-marda-loop",
+  "type": "location",
+  "meta": {
+    "title": "Carpet Cleaning Marda Loop Calgary | Carpet Hero",
+    "description": "Professional carpet cleaning in Marda Loop, South Calgary, and Altadore. Owner-operated, 1-hour dry time, 100% non-toxic. Starting at $129. Call 403-400-4026.",
+    "keywords": ["carpet cleaning Marda Loop", "carpet cleaner South Calgary", "carpet cleaning Altadore", "carpet cleaning 33rd Avenue SW Calgary"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning in Marda Loop, South Calgary & Altadore",
+    "subtitle": "Owner-operated carpet cleaning for the Marda Loop and surrounding inner SW communities.",
+    "service_area": "Marda Loop, South Calgary, Altadore, and surrounding SW Calgary neighbourhoods",
+    "intro": "Marda Loop, South Calgary, and Altadore have a mix of character homes, infill builds, and longtime family residences, each with its own carpet situation. Carpet Hero serves all three with a direct, no-fuss approach: low-moisture or steam cleaning tailored to the carpet, 1-hour dry time, and 100% non-toxic products. Adam books every job himself and shows up personally. Pricing starts at $129 for 3 bedrooms.",
+    "highlights": [
+      {"icon": "⏱️", "heading": "1-Hour Dry Time", "body": "Our low-moisture method means your carpets are dry and ready to walk on within the hour. No fans, no waiting until the next day."},
+      {"icon": "🌿", "heading": "100% Non-Toxic", "body": "Safe for kids, pets, and anyone with sensitivities. No harsh chemicals, ever. Right for the family homes and urban infills throughout this area."},
+      {"icon": "💰", "heading": "Starts at $129", "body": "3 bedrooms cleaned starting at $129. Upfront pricing for your specific home, no padding."},
+      {"icon": "👤", "heading": "Owner Operated", "body": "Adam shows up personally to every job in Marda Loop, South Calgary, and Altadore. No crew you have never met, no franchise policy."}
+    ],
+    "why_carpet_hero": "Marda Loop and Altadore are walkable, community-focused areas where reputation travels fast. Adam knows that every job in South Calgary is a reflection of Carpet Hero as a whole, which is why he handles each one personally. The money-back guarantee is on every booking without exception.",
+    "faq": [
+      {"q": "Do you clean carpets in Marda Loop and Altadore?", "a": "Yes. Carpet Hero serves Marda Loop, South Calgary, Altadore, and the surrounding area. Call 403-400-4026 to book or check availability."},
+      {"q": "I have a new infill build in Altadore with light-coloured carpet. Can you clean it without risk of damage?", "a": "Yes. Light-coloured carpet on new builds requires care, and Adam takes it seriously. He will assess the carpet type and use the least aggressive method that still achieves a thorough clean."},
+      {"q": "How much does carpet cleaning cost in Marda Loop?", "a": "3 bedrooms start at $129. Pricing for your specific Marda Loop home is quoted upfront before any work begins. No ambiguity."},
+      {"q": "Can you handle pet stains in an Altadore home?", "a": "Yes. Pet stain and odour treatment is available as part of any carpet cleaning visit. Adam applies a targeted treatment to affected areas before the main clean so it gets the best possible result."},
+      {"q": "How long does it take for my carpets to dry?", "a": "With low-moisture cleaning, most carpets in Marda Loop and Altadore homes are dry within 1 hour. Steam-cleaned carpets may take a bit longer depending on the carpet pile and thickness."}
+    ],
+    "related_services": [
+      {"slug": "carpet-cleaning-sw-calgary", "name": "Carpet Cleaning SW Calgary"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal"},
+      {"slug": "upholstery-cleaning-calgary", "name": "Upholstery Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning"}
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "commercial-carpet-cleaning-calgary",
+  "type": "service",
+  "meta": {
+    "title": "Commercial Carpet Cleaning Calgary | Offices & Retail Spaces | Carpet Hero",
+    "description": "Professional commercial carpet cleaning in Calgary for offices, retail, and small business spaces. Minimal disruption, fast dry time. Call Adam at 403-400-4026.",
+    "keywords": ["commercial carpet cleaning Calgary", "office carpet cleaning Calgary", "retail carpet cleaning Calgary", "business carpet cleaning Calgary"]
+  },
+  "content": {
+    "heading": "Commercial Carpet Cleaning in Calgary",
+    "subtitle": "Professional cleaning for offices, retail spaces, and commercial properties — scheduled around your business, not ours.",
+    "service_area": "Calgary, Airdrie, Chestermere, Okotoks, and Cochrane",
+    "intro": "Commercial carpets take heavy foot traffic and show wear faster than residential carpet. Regular professional cleaning extends the life of your flooring investment and keeps your space looking professional for clients and staff. Carpet Hero services offices, retail spaces, and small commercial properties with minimal disruption, scheduling around your business hours.",
+    "highlights": [
+      {
+        "icon": "🏢",
+        "heading": "Flexible Scheduling",
+        "body": "After-hours, early morning, or weekend cleaning available. Your business keeps running while Adam takes care of the carpets."
+      },
+      {
+        "icon": "⏱️",
+        "heading": "1-Hour Dry Time",
+        "body": "Low-moisture cleaning gets commercial carpets dry in about an hour, so staff and customers aren't walking on wet flooring."
+      },
+      {
+        "icon": "🌿",
+        "heading": "Non-Toxic Products",
+        "body": "Safe for office environments. No strong chemical smell left behind for staff or customers to deal with the next morning."
+      },
+      {
+        "icon": "💰",
+        "heading": "Transparent Pricing",
+        "body": "Clear, upfront commercial pricing. Adam provides a quote before the job so there are no billing surprises."
+      }
+    ],
+    "why_carpet_hero": "As an owner-operator, Adam is accountable in a way that large cleaning companies aren't. He shows up when he says he will, does the job himself, and isn't managing a crew of variable-quality technicians. For small to medium commercial spaces that need reliable, recurring carpet maintenance, that consistency matters. And because he carries a money-back guarantee, you're not taking a risk.",
+    "faq": [
+      {
+        "question": "Can you clean commercial carpets after business hours?",
+        "answer": "Yes. Adam schedules around your business needs. Early morning and evening appointments are available for commercial clients who can't have carpets cleaned during operating hours."
+      },
+      {
+        "question": "How often should commercial carpets be cleaned?",
+        "answer": "High-traffic commercial carpets typically need professional cleaning every 3 to 6 months. Lower-traffic areas can go 6 to 12 months between cleans. Adam can help you set up a maintenance schedule."
+      },
+      {
+        "question": "What size commercial space do you handle?",
+        "answer": "Carpet Hero is best suited for small to medium commercial spaces: offices, retail units, clinics, and similar properties. For very large facilities, contact Adam to discuss scope and scheduling."
+      },
+      {
+        "question": "Do I need to move office furniture before you arrive?",
+        "answer": "For accessible areas under desks and around workstations, Adam works around existing furniture. For larger pieces, a quick clear before the appointment helps. He'll advise when booking."
+      },
+      {
+        "question": "Do you offer recurring commercial cleaning contracts?",
+        "answer": "Contact Adam to discuss ongoing commercial arrangements. Regular scheduling ensures your carpets stay in good condition and can often be bundled at a better rate."
+      }
+    ],
+    "related_services": [
+      { "slug": "low-moisture-carpet-cleaning-calgary", "name": "Low-Moisture Cleaning" },
+      { "slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning" },
+      { "slug": "stain-removal-carpet-calgary", "name": "Stain Removal" },
+      { "slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning" }
+    ]
+  }
+}

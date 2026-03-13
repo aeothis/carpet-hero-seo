@@ -1,0 +1,66 @@
+{
+  "slug": "professional-vs-diy-carpet-cleaning",
+  "type": "comparison",
+  "meta": {
+    "title": "Professional vs DIY Carpet Cleaning Calgary | Is It Worth Hiring a Pro?",
+    "description": "Is renting a carpet cleaning machine worth it, or should you hire a professional? Calgary homeowners guide from Carpet Hero. Starting at $129. Call 403-400-4026.",
+    "keywords": ["professional vs DIY carpet cleaning Calgary", "rent carpet cleaner Calgary", "carpet cleaning machine rental Calgary", "is professional carpet cleaning worth it"]
+  },
+  "content": {
+    "heading": "Professional vs DIY Carpet Cleaning in Calgary",
+    "subtitle": "Renting a machine seems cheaper until you add it all up — here's the honest comparison.",
+    "service_area": "Calgary",
+    "intro": "Rental carpet cleaning machines are available at most Calgary hardware and grocery stores, and the upfront cost looks appealing. But the results, dry time, and actual cost often tell a different story. Here's a straightforward look at what you're actually getting with each option so you can decide what makes sense for your situation.",
+    "highlights": [
+      {
+        "icon": "💪",
+        "heading": "Cleaning Power",
+        "body": "Professional: Commercial-grade equipment with far higher suction and water pressure. DIY rental: Consumer-grade machines with limited extraction power, leaving more moisture and dirt behind."
+      },
+      {
+        "icon": "⏱️",
+        "heading": "Dry Time",
+        "body": "Professional (Carpet Hero): 1 hour with low-moisture, 4-6 hours with steam. DIY rental: 12 to 24 hours is common due to poor extraction, with real risk of mould in Alberta's climate."
+      },
+      {
+        "icon": "💰",
+        "heading": "True Cost",
+        "body": "DIY: Machine rental ($40-$80), cleaning solution, time and effort, plus risk of overwetting or damage. Professional (Carpet Hero): From $129 for 3 bedrooms, done properly with a guarantee."
+      },
+      {
+        "icon": "🌿",
+        "heading": "Products",
+        "body": "Professional (Carpet Hero): 100% non-toxic, matched to your carpet type. DIY rental: Rental machine solution is generic, may leave residue that attracts more dirt over time."
+      }
+    ],
+    "why_carpet_hero": "Carpet Hero starts at $129 for up to 3 bedrooms. Once you account for machine rental cost, solution, your time, and the realistic chance of a worse result, hiring Adam is often the more economical choice — and almost always the better result. Add the 1-hour dry time and the money-back guarantee, and the value proposition for professional cleaning is strong.",
+    "faq": [
+      {
+        "question": "Are rental carpet cleaning machines effective?",
+        "answer": "They can remove light surface dirt reasonably well. The main limitation is extraction power — rental machines don't pull nearly as much moisture and soil out of the carpet as professional equipment. This means longer dry times, more residue left behind, and less thorough cleaning on anything beyond light soiling."
+      },
+      {
+        "question": "Can I damage my carpet using a rental machine?",
+        "answer": "Yes. Over-wetting is the most common mistake — applying too much water without extracting it properly. This can lead to backing delamination, mould growth in the underlay, and shrinkage on natural fibre carpets. Professional equipment is calibrated for the right water volume and pressure."
+      },
+      {
+        "question": "How much does it actually cost to rent a carpet cleaner in Calgary?",
+        "answer": "Machine rental typically runs $40 to $80 per day at Calgary hardware stores. Add solution cost, your time (usually a half day for a 3-bedroom home), and any mistakes — and the cost often approaches or exceeds a professional clean, without the guarantee."
+      },
+      {
+        "question": "What about DIY carpet cleaning with a portable home machine?",
+        "answer": "Home carpet shampooers and spot cleaners are useful for quick spot treatment and light maintenance. They're not a substitute for periodic deep cleaning with professional equipment. The suction power difference is significant."
+      },
+      {
+        "question": "When does DIY carpet cleaning make sense?",
+        "answer": "For light spot treatment of a fresh spill — immediately after it happens — a good home spot cleaner can work well. For anything requiring a full carpet clean, professional equipment delivers better results with less risk."
+      }
+    ],
+    "related_services": [
+      { "slug": "steam-cleaning-vs-dry-cleaning-calgary", "name": "Steam vs Dry Cleaning" },
+      { "slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning" },
+      { "slug": "affordable-carpet-cleaning-calgary", "name": "Affordable Carpet Cleaning" },
+      { "slug": "stain-removal-carpet-calgary", "name": "Stain Removal" }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "carpet-cleaning-beltline-calgary",
+  "type": "location",
+  "meta": {
+    "title": "Carpet Cleaning Beltline Calgary | Carpet Hero",
+    "description": "Professional carpet cleaning in the Beltline, Victoria Park, and Connaught. Owner-operated, 1-hour dry time, 100% non-toxic. Starting at $129. Call 403-400-4026.",
+    "keywords": ["carpet cleaning Beltline Calgary", "carpet cleaner Victoria Park Calgary", "carpet cleaning Connaught Calgary", "downtown Calgary carpet cleaning"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning in the Beltline, Victoria Park & Connaught",
+    "subtitle": "Owner-operated carpet cleaning for Calgary's urban core communities.",
+    "service_area": "Beltline, Victoria Park, Connaught, and surrounding inner-city Calgary neighbourhoods",
+    "intro": "The Beltline, Victoria Park, and Connaught are some of the densest residential areas in Calgary, filled with condos, lofts, and townhomes where carpet sees constant use. Whether it is a unit that has been rented out, a loft that needs a refresh, or a condo getting ready for sale, Carpet Hero delivers professional-grade carpet cleaning starting at $129. Adam handles every booking personally, with low-moisture cleaning that gets the job done and dries in about an hour.",
+    "highlights": [
+      {"icon": "⏱️", "heading": "1-Hour Dry Time", "body": "Our low-moisture method means your carpets are dry and ready to walk on within the hour. Perfect for urban units where quick turnaround matters."},
+      {"icon": "🌿", "heading": "100% Non-Toxic", "body": "Safe for kids, pets, and anyone with sensitivities. No harsh chemicals, ever. Good for tightly ventilated condo spaces."},
+      {"icon": "💰", "heading": "Starts at $129", "body": "3 bedrooms cleaned starting at $129. Condo and smaller unit pricing available upfront before any work begins."},
+      {"icon": "👤", "heading": "Owner Operated", "body": "Adam shows up personally to every job in the Beltline, Victoria Park, and Connaught. No franchise, no randomized crew."}
+    ],
+    "why_carpet_hero": "Urban carpet cleaning in the Beltline and Victoria Park comes with its own set of logistics, from elevator access to parking to condo board rules on chemical use. Adam is familiar with inner-city cleaning constraints and works within them. Every Beltline job is backed by the same money-back guarantee as every other Carpet Hero job.",
+    "faq": [
+      {"q": "Do you clean carpet in Beltline condos and Victoria Park lofts?", "a": "Yes. Carpet Hero regularly works in the Beltline, Victoria Park, and Connaught. Call 403-400-4026 to book and confirm your building access situation so Adam can plan accordingly."},
+      {"q": "I am getting my Beltline condo ready to sell. How soon can you come?", "a": "Pre-sale carpet cleaning is a common request in the Beltline. Call 403-400-4026 or book online at carpethero.ca/book-now to check availability. Adam can often accommodate short-notice bookings."},
+      {"q": "How much does carpet cleaning cost for a 2-bedroom condo in the Beltline?", "a": "Carpet cleaning starts at $129 for 3 bedrooms, so a 2-bedroom condo is well within that starting price. Adam will confirm the exact price for your unit before work begins."},
+      {"q": "Is low-moisture cleaning safe to use in a condo with neighbours below?", "a": "Yes. Low-moisture cleaning uses significantly less water than traditional steam cleaning, which means far less risk of moisture seeping through to the unit below. It is the preferred method for condo cleaning in buildings like those in the Beltline."},
+      {"q": "Do you offer move-out carpet cleaning for Connaught rentals?", "a": "Yes. Move-out cleaning is available throughout Connaught and the Beltline. It is one of the most common jobs in the area. Book online at carpethero.ca/book-now or call 403-400-4026."}
+    ],
+    "related_services": [
+      {"slug": "carpet-cleaning-nw-calgary", "name": "Carpet Cleaning NW Calgary"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal"},
+      {"slug": "upholstery-cleaning-calgary", "name": "Upholstery Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning"}
+    ]
+  }
+}

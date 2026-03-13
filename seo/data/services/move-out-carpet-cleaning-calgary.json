@@ -1,0 +1,66 @@
+{
+  "slug": "move-out-carpet-cleaning-calgary",
+  "type": "service",
+  "meta": {
+    "title": "Move-Out Carpet Cleaning Calgary | End-of-Lease Cleaning | Carpet Hero",
+    "description": "Professional move-out carpet cleaning in Calgary for renters and landlords. Fast dry time, money-back guarantee. Owner-operated by Adam. Starting at $129. Call 403-400-4026.",
+    "keywords": ["move out carpet cleaning Calgary", "end of lease carpet cleaning Calgary", "rental carpet cleaning Calgary", "carpet cleaning for renters Calgary"]
+  },
+  "content": {
+    "heading": "Move-Out Carpet Cleaning in Calgary",
+    "subtitle": "Get your deposit back. Professional carpet cleaning built for end-of-lease situations.",
+    "service_area": "Calgary, Airdrie, Chestermere, Okotoks, and Cochrane",
+    "intro": "Failing a move-out inspection because of dirty carpets is one of the most common reasons tenants lose part of their deposit. Carpet Hero handles move-out carpet cleaning across Calgary with a focus on results that satisfy landlords and property managers. The 1-hour dry time means you can schedule the clean right before your final walkthrough without waiting around for carpets to dry.",
+    "highlights": [
+      {
+        "icon": "🔑",
+        "heading": "Deposit-Ready Results",
+        "body": "Adam understands what landlords look for on move-out inspections. The clean is thorough enough to meet rental property standards."
+      },
+      {
+        "icon": "⏱️",
+        "heading": "1-Hour Dry Time",
+        "body": "Schedule your clean the same day as your inspection. Carpets are dry in about an hour so there's no conflict with your move-out timeline."
+      },
+      {
+        "icon": "💰",
+        "heading": "Money-Back Guarantee",
+        "body": "If the carpets don't pass inspection due to cleaning quality, Adam will come back. You're covered."
+      },
+      {
+        "icon": "📅",
+        "heading": "Flexible Scheduling",
+        "body": "Move-outs are time-sensitive. Adam works with your schedule, including availability around key moving dates."
+      }
+    ],
+    "why_carpet_hero": "Adam has done hundreds of move-out cleans in Calgary and understands the standard that landlords and property managers expect. Because he's owner-operated and not juggling a franchise route, he can schedule around your move-out date and give you a clean that meets or exceeds what's needed for your deposit return. The money-back guarantee gives you extra peace of mind on an already stressful day.",
+    "faq": [
+      {
+        "question": "Will carpet cleaning help me get my deposit back?",
+        "answer": "In most cases, yes. Most landlords in Calgary require professionally cleaned carpets as part of the move-out process. A professional clean is almost always cheaper than the deduction a landlord will make if you don't provide one."
+      },
+      {
+        "question": "Do you provide a receipt or invoice for the landlord?",
+        "answer": "Yes. Adam provides a receipt for every job that includes the date of service and services performed. This is standard documentation for move-out purposes."
+      },
+      {
+        "question": "Can you handle move-out cleaning on short notice?",
+        "answer": "Adam does his best to accommodate tight timelines. Contact him as early as possible — move-out season in Calgary (spring and summer) gets busy. Call 403-400-4026 to check availability."
+      },
+      {
+        "question": "Do the carpets need to be vacuumed before you arrive?",
+        "answer": "A basic vacuum beforehand helps, but Adam can handle the pre-vacuuming if the unit is already empty. Confirm with him when booking."
+      },
+      {
+        "question": "What's the cost for move-out carpet cleaning?",
+        "answer": "Carpet cleaning starts at $129 for up to 3 bedrooms. Larger units are priced based on area. Adam provides a quote before the job — no surprises after the fact."
+      }
+    ],
+    "related_services": [
+      { "slug": "low-moisture-carpet-cleaning-calgary", "name": "Low-Moisture Cleaning" },
+      { "slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning" },
+      { "slug": "stain-removal-carpet-calgary", "name": "Stain Removal" },
+      { "slug": "odour-removal-carpet-calgary", "name": "Odour Removal" }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "upholstery-cleaning-calgary",
+  "type": "service",
+  "meta": {
+    "title": "Upholstery Cleaning Calgary | Sofas, Chairs & Fabric Furniture | Carpet Hero",
+    "description": "Professional upholstery cleaning in Calgary for sofas, chairs, and fabric furniture. Non-toxic, fast drying. Owner-operated by Adam. Starting at $80. Call 403-400-4026.",
+    "keywords": ["upholstery cleaning Calgary", "sofa cleaning Calgary", "fabric furniture cleaning Calgary", "couch cleaning Calgary"]
+  },
+  "content": {
+    "heading": "Upholstery Cleaning in Calgary",
+    "subtitle": "Professional cleaning for sofas, chairs, and fabric furniture — without the long dry times or harsh chemicals.",
+    "service_area": "Calgary, Airdrie, Chestermere, Okotoks, and Cochrane",
+    "intro": "Upholstered furniture traps dust, skin cells, pet hair, and spills over time, even when it doesn't look visibly dirty. Carpet Hero's upholstery cleaning service removes embedded grime, refreshes fabric, and eliminates odours using methods matched to your specific fabric type. Starting at $80, it's one of the best value services Adam offers.",
+    "highlights": [
+      {
+        "icon": "🛋️",
+        "heading": "All Fabric Types",
+        "body": "From microfibre and velvet to linen and synthetic blends, Adam identifies your fabric type before selecting the right cleaning method."
+      },
+      {
+        "icon": "🌿",
+        "heading": "Non-Toxic Products",
+        "body": "100% non-toxic cleaning solutions, safe for kids and pets. No chemical residue left behind on surfaces you sit on every day."
+      },
+      {
+        "icon": "⏱️",
+        "heading": "Fast Drying",
+        "body": "Low-moisture methods keep drying time short so your furniture is usable the same day."
+      },
+      {
+        "icon": "💰",
+        "heading": "From $80",
+        "body": "Transparent upholstery pricing starting at $80. Adam quotes before he cleans — no surprises on the invoice."
+      }
+    ],
+    "why_carpet_hero": "Unlike franchise cleaners who use the same method on everything, Adam assesses each piece of furniture before he starts. Delicate fabrics need a gentler approach than heavy-duty commercial blends, and getting it wrong can damage the material. Because Adam handles every job personally, you get someone with the experience and attention to detail to do it right the first time.",
+    "faq": [
+      {
+        "question": "What types of upholstery do you clean?",
+        "answer": "Sofas, sectionals, armchairs, dining chairs, ottomans, and most fabric-upholstered furniture. Adam checks the fabric type and care label before selecting a method. If a piece isn't suitable for wet cleaning, he'll tell you before starting."
+      },
+      {
+        "question": "How long does upholstery take to dry?",
+        "answer": "With the low-moisture method, most pieces are dry within 1 to 2 hours. Steam cleaning takes a bit longer depending on the fabric density. Adam will give you an estimate based on your specific furniture."
+      },
+      {
+        "question": "Can you remove stains from upholstery?",
+        "answer": "Yes. Common stains like food, drink, and pet accidents respond well to professional treatment. Older set stains can be more challenging, but Adam will assess and give you an honest expectation before beginning."
+      },
+      {
+        "question": "Is upholstery cleaning worth it vs. buying a new sofa?",
+        "answer": "Often, yes. A quality sofa can look and smell like new after a professional clean. At $80 and up, it's a fraction of the cost of replacement. If the sofa is heavily damaged structurally, Adam will let you know."
+      },
+      {
+        "question": "Do I need to move furniture before you arrive?",
+        "answer": "No. Adam brings everything needed and works around your space. For larger pieces, just clear the immediate area so he can work efficiently."
+      }
+    ],
+    "related_services": [
+      { "slug": "couch-cleaning-calgary", "name": "Couch Cleaning" },
+      { "slug": "stain-removal-carpet-calgary", "name": "Stain Removal" },
+      { "slug": "odour-removal-carpet-calgary", "name": "Odour Removal" },
+      { "slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal" }
+    ]
+  }
+}

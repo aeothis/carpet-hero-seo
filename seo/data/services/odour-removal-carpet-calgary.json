@@ -1,0 +1,66 @@
+{
+  "slug": "odour-removal-carpet-calgary",
+  "type": "service",
+  "meta": {
+    "title": "Carpet Odour Removal Calgary | Pet, Smoke & Musty Smell Elimination | Carpet Hero",
+    "description": "Professional carpet odour elimination in Calgary for pet, smoke, and musty smells. Non-toxic treatments that eliminate the source. Call Adam at 403-400-4026.",
+    "keywords": ["carpet odour removal Calgary", "carpet smell removal Calgary", "pet odour carpet Calgary", "smoke smell carpet cleaning Calgary", "musty carpet Calgary"]
+  },
+  "content": {
+    "heading": "Carpet Odour Removal in Calgary",
+    "subtitle": "Eliminate carpet odours at the source — not just mask them with fragrance.",
+    "service_area": "Calgary, Airdrie, Chestermere, Okotoks, and Cochrane",
+    "intro": "Most carpet deodorizers don't eliminate odours — they cover them temporarily with fragrance until the underlying source reasserts itself. Carpet Hero's odour removal service identifies the source of the smell and treats it directly, whether that's pet urine soaked into the backing, smoke particles embedded in fibres, or moisture causing musty growth. The goal is carpets that don't need to be freshened constantly because the cause is gone.",
+    "highlights": [
+      {
+        "icon": "🦠",
+        "heading": "Source Elimination",
+        "body": "Odour treatments target the bacteria, uric acid crystals, or organic matter causing the smell — not just the surface scent."
+      },
+      {
+        "icon": "🐾",
+        "heading": "Pet Urine Specialization",
+        "body": "Enzyme treatments break down uric acid crystals in pet urine, eliminating the odour rather than temporarily suppressing it."
+      },
+      {
+        "icon": "🌿",
+        "heading": "Non-Toxic, Fragrance-Free",
+        "body": "Treatments are non-toxic and don't rely on heavy fragrance to mask odours. What you're left with is genuinely clean, not just perfumed."
+      },
+      {
+        "icon": "💰",
+        "heading": "Money-Back Guarantee",
+        "body": "If the odour returns after treatment, Adam returns too. You're not paying for a temporary fix."
+      }
+    ],
+    "why_carpet_hero": "The difference between a proper odour treatment and a deodorizing spray is the difference between the smell being gone and the smell being delayed. Adam uses enzyme treatments for biological odours (pet, food) and specific treatments for smoke and musty smells, matched to the cause. As an owner-operator, he takes the time to locate the full extent of the odour source rather than treating just the surface area.",
+    "faq": [
+      {
+        "question": "What types of carpet odours can you eliminate?",
+        "answer": "Pet urine (dog and cat), cigarette and smoke odours, musty and mildew smells, food odours, and general stale carpet smell. Each requires a different treatment approach, and Adam selects the right one based on what you're dealing with."
+      },
+      {
+        "question": "Why does my carpet smell worse when it's humid or wet?",
+        "answer": "Odour-causing compounds — especially uric acid from pet urine — reactivate when they absorb moisture. If your carpet smells stronger in humid conditions or after cleaning, the underlying source hasn't been fully removed. This is exactly what Adam's enzyme treatment addresses."
+      },
+      {
+        "question": "Can you remove cigarette smoke smell from carpet?",
+        "answer": "Yes. Smoke particles embed in carpet fibres and can be stubborn. Treatment involves deep extraction combined with specific oxidizing agents that neutralize smoke compounds. Results are usually very good, though heavily smoke-saturated carpets in long-term smoker homes may require multiple treatments."
+      },
+      {
+        "question": "Will the odour come back after treatment?",
+        "answer": "When the source is fully treated, no. If there is any recurrence, the Carpet Hero money-back guarantee means Adam comes back to address it. The goal is permanent elimination, not temporary freshness."
+      },
+      {
+        "question": "How do I know if the odour is in the carpet or the subfloor?",
+        "answer": "For severe pet urine cases, odour can penetrate the carpet backing, underlay, and even the subfloor. Adam will assess the extent of the contamination before recommending a treatment. In cases where the subfloor is affected, he'll be upfront about what carpet cleaning can and cannot fix."
+      }
+    ],
+    "related_services": [
+      { "slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal" },
+      { "slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning" },
+      { "slug": "steam-cleaning-carpet-calgary", "name": "Steam Cleaning" },
+      { "slug": "carpet-cleaning-for-allergies-calgary", "name": "Allergy Carpet Cleaning" }
+    ]
+  }
+}

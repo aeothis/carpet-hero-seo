@@ -1,0 +1,35 @@
+{
+  "slug": "carpet-cleaning-airdrie",
+  "type": "location",
+  "meta": {
+    "title": "Carpet Cleaning Airdrie | Carpet Hero",
+    "description": "Professional carpet cleaning in Airdrie. Owner-operated, 1-hour dry time, 100% non-toxic. Starting at $129. Book online or call 403-400-4026.",
+    "keywords": ["carpet cleaning Airdrie", "carpet cleaner Airdrie AB", "carpet cleaning Bayside Airdrie", "carpet cleaning Coopers Crossing", "carpet cleaning Kings Heights Airdrie"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning in Airdrie",
+    "subtitle": "Professional, owner-operated carpet cleaning serving Airdrie neighbourhoods.",
+    "service_area": "Airdrie including Bayside, Reunion, Coopers Crossing, Kings Heights, and surrounding areas",
+    "intro": "Airdrie is growing fast, and neighbourhoods like Coopers Crossing, Bayside, Reunion, and Kings Heights are full of newer homes where carpet quality is worth protecting. Carpet Hero makes the drive to Airdrie to deliver the same owner-operated service Calgary customers count on. Low-moisture cleaning, 1-hour dry time, and 100% non-toxic products, all starting at $129 for 3 bedrooms.",
+    "highlights": [
+      {"icon": "⏱️", "heading": "1-Hour Dry Time", "body": "Our low-moisture method means your carpets are dry and ready to walk on within the hour. Great for Airdrie families who need the house back quickly."},
+      {"icon": "🌿", "heading": "100% Non-Toxic", "body": "Safe for kids, pets, and anyone with sensitivities. No harsh chemicals, ever."},
+      {"icon": "💰", "heading": "Starts at $129", "body": "3 bedrooms cleaned starting at $129. Same honest pricing as Calgary, no travel surcharge surprises."},
+      {"icon": "👤", "heading": "Owner Operated", "body": "Adam personally handles every job in Airdrie. You are not getting a franchise tech or a subcontractor. You get the owner."}
+    ],
+    "why_carpet_hero": "Airdrie homeowners do not need to settle for a big franchise chain or an unknown local crew. Adam from Carpet Hero makes the trip from Calgary to Airdrie regularly, bringing the same standard of care to Coopers Crossing and Bayside that he delivers everywhere else. The money-back guarantee applies to every Airdrie job.",
+    "faq": [
+      {"q": "Does Carpet Hero travel to Airdrie?", "a": "Yes. Carpet Hero serves Airdrie including Bayside, Reunion, Coopers Crossing, and Kings Heights. Call 403-400-4026 to book or confirm your address is covered."},
+      {"q": "Is there a travel fee for Airdrie carpet cleaning?", "a": "Carpet Hero keeps pricing straightforward. The job price starts at $129 for 3 bedrooms. Any applicable travel considerations are discussed upfront before booking, so there are no surprises."},
+      {"q": "How long does carpet cleaning take for a typical Airdrie home?", "a": "Most 3-bedroom homes in Airdrie take 1.5 to 2.5 hours to clean, including setup and final inspection. Dry time is about 1 hour after the clean is complete."},
+      {"q": "Do you clean carpet on stairs in Airdrie homes?", "a": "Yes. Stairs can be added to any booking. Adam will quote the stair price before starting, and it is included in the upfront total."},
+      {"q": "Are your products safe for children and pets?", "a": "Yes. Every product used is 100% non-toxic. It is safe for kids, dogs, cats, and anyone who spends time on the floor. This is a standard at Carpet Hero, not an upgrade."}
+    ],
+    "related_services": [
+      {"slug": "carpet-cleaning-nw-calgary", "name": "Carpet Cleaning NW Calgary"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal"},
+      {"slug": "upholstery-cleaning-calgary", "name": "Upholstery Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning"}
+    ]
+  }
+}

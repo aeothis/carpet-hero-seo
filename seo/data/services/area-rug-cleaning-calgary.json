@@ -1,0 +1,66 @@
+{
+  "slug": "area-rug-cleaning-calgary",
+  "type": "service",
+  "meta": {
+    "title": "Area Rug Cleaning Calgary | Persian, Wool & Synthetic Rugs | Carpet Hero",
+    "description": "Professional area rug cleaning in Calgary for Persian, wool, synthetic, and delicate rugs. Non-toxic, owner-operated. Call Adam at 403-400-4026.",
+    "keywords": ["area rug cleaning Calgary", "Persian rug cleaning Calgary", "wool rug cleaning Calgary", "rug cleaning Calgary"]
+  },
+  "content": {
+    "heading": "Area Rug Cleaning in Calgary",
+    "subtitle": "Safe, effective cleaning for area rugs — including delicate Persian, wool, and hand-knotted rugs.",
+    "service_area": "Calgary, Airdrie, Chestermere, Okotoks, and Cochrane",
+    "intro": "Area rugs, especially high-value ones, require more care than wall-to-wall carpet. The wrong method can cause colour bleed, shrinkage, or fibre damage. Carpet Hero's rug cleaning service starts with a fabric and dye test before any solution is applied, so your rug gets cleaned effectively without any risk to the material or colours.",
+    "highlights": [
+      {
+        "icon": "🏺",
+        "heading": "All Rug Types",
+        "body": "Persian, Turkish, wool, silk blend, jute, synthetic, and machine-made rugs. Adam identifies the construction and fibre type before selecting a cleaning method."
+      },
+      {
+        "icon": "🌿",
+        "heading": "Colour-Safe Products",
+        "body": "Non-toxic, colour-safe cleaning solutions. A dye stability test is performed on every rug before cleaning begins."
+      },
+      {
+        "icon": "🔍",
+        "heading": "Fabric Assessment First",
+        "body": "Every rug is assessed for fibre type, construction, and existing damage before any cleaning starts. No guesswork."
+      },
+      {
+        "icon": "💰",
+        "heading": "Money-Back Guarantee",
+        "body": "If you're not satisfied with the result, Adam will come back and make it right. That's the Carpet Hero guarantee on every job."
+      }
+    ],
+    "why_carpet_hero": "High-value rugs can be damaged by cleaners who don't know what they're working with. Adam takes time to properly identify your rug's materials and construction before choosing the right cleaning approach. As an owner-operator, he handles your rug personally — not a junior technician on a franchise route. That level of care makes a difference, especially on Persian or antique rugs.",
+    "faq": [
+      {
+        "question": "Can you clean a hand-knotted Persian rug?",
+        "answer": "Yes, with care. Persian and other hand-knotted rugs need a gentler approach than machine-made synthetics. Adam performs a dye test first to confirm colour stability, then uses a method appropriate for the fibre type. Heavily soiled or antique rugs may require more conservative treatment."
+      },
+      {
+        "question": "Will area rug cleaning cause colours to bleed?",
+        "answer": "Not when done properly. A dye stability test is standard practice before any solution is applied. If a rug shows signs of unstable dye, Adam will advise you on the safest available option."
+      },
+      {
+        "question": "Can you clean a wool area rug?",
+        "answer": "Yes. Wool requires lower water temperatures and specific pH-balanced cleaners. Adam uses a method suited to wool — avoiding the over-wetting and harsh alkaline products that can cause wool to shrink or felt."
+      },
+      {
+        "question": "Do you clean rugs in-home or do I need to bring them to a facility?",
+        "answer": "Carpet Hero cleans area rugs in your home. For very large or heavily soiled rugs, contact Adam to discuss the best approach for your specific piece."
+      },
+      {
+        "question": "How long does area rug cleaning take to dry?",
+        "answer": "It depends on the fibre type and method used. Synthetic rugs with low-moisture cleaning dry in about 1 hour. Wool and natural fibre rugs may take longer. Adam will give you a specific estimate based on your rug."
+      }
+    ],
+    "related_services": [
+      { "slug": "stain-removal-carpet-calgary", "name": "Stain Removal" },
+      { "slug": "steam-cleaning-carpet-calgary", "name": "Steam Cleaning" },
+      { "slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning" },
+      { "slug": "odour-removal-carpet-calgary", "name": "Odour Removal" }
+    ]
+  }
+}

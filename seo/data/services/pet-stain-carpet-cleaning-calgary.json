@@ -1,0 +1,66 @@
+{
+  "slug": "pet-stain-carpet-cleaning-calgary",
+  "type": "service",
+  "meta": {
+    "title": "Pet Stain Carpet Cleaning Calgary | Carpet Hero",
+    "description": "Specialized pet stain and odour removal for Calgary carpets. Non-toxic, safe for pets and kids. Owner-operated by Adam. Starting at $129. Call 403-400-4026.",
+    "keywords": ["pet stain carpet cleaning Calgary", "pet odour removal carpet Calgary", "dog urine carpet cleaning Calgary", "cat urine removal Calgary carpet"]
+  },
+  "content": {
+    "heading": "Pet Stain Carpet Cleaning in Calgary",
+    "subtitle": "Specialized stain and odour removal that actually works on pet accidents.",
+    "service_area": "Calgary, Airdrie, Chestermere, Okotoks, and Cochrane",
+    "intro": "Pet accidents don't just stain your carpet — they soak into the backing and padding underneath, where most cleaners never reach. Adam at Carpet Hero uses targeted enzyme treatments combined with either low-moisture or steam extraction to break down urine crystals and eliminate odours at the source. The result is carpet that smells clean because it is clean, not just masked.",
+    "highlights": [
+      {
+        "icon": "🐾",
+        "heading": "Enzyme Treatment",
+        "body": "Biological enzyme cleaners break down the uric acid crystals that cause lingering pet odours. Standard cleaning alone won't do this."
+      },
+      {
+        "icon": "🌿",
+        "heading": "100% Non-Toxic",
+        "body": "Every product used is safe for pets and children. You won't have to keep your dog off the carpet for days after the clean."
+      },
+      {
+        "icon": "⏱️",
+        "heading": "1-Hour Dry Time",
+        "body": "Low-moisture methods mean your carpet is dry in about an hour. No wet carpet, no mould risk, no waiting around."
+      },
+      {
+        "icon": "💰",
+        "heading": "Money-Back Guarantee",
+        "body": "If the stain or odour comes back, so does Adam. The job isn't done until you're satisfied."
+      }
+    ],
+    "why_carpet_hero": "Adam has handled hundreds of pet stain jobs across Calgary and knows that every situation is different — a fresh accident versus an old set stain needs a different approach. Because he's owner-operated, he takes the time to assess each area properly rather than rushing through a set process. And because every product is non-toxic, your pets can be back on the carpet the same day.",
+    "faq": [
+      {
+        "question": "Can you remove old, set-in pet urine stains?",
+        "answer": "Yes, though results depend on how long the stain has been there and whether it has penetrated the padding. Adam will assess the affected area first and give you an honest assessment. In many cases, enzyme treatment followed by extraction removes both the stain and the odour completely."
+      },
+      {
+        "question": "Will the odour come back after cleaning?",
+        "answer": "If only the surface is cleaned, yes — uric acid crystals in the backing can re-activate with humidity. Carpet Hero treats the full depth of the contamination, not just the top layer. The money-back guarantee covers you if the odour returns."
+      },
+      {
+        "question": "Is the cleaning process safe for my cat or dog?",
+        "answer": "Completely. All products used by Carpet Hero are 100% non-toxic and pet-safe. There's no need to remove pets from the home during cleaning or restrict access to the carpet afterward."
+      },
+      {
+        "question": "How long does pet stain cleaning take?",
+        "answer": "A typical job takes 1 to 2 hours depending on the number of affected areas. Dry time is approximately 1 hour with the low-moisture method, so you're looking at being back to normal within a few hours total."
+      },
+      {
+        "question": "What's the cost for pet stain removal?",
+        "answer": "Carpet cleaning starts at $129 for up to 3 bedrooms. Pet stain treatment is an add-on based on the number and severity of affected areas. Adam will walk you through pricing before any work begins."
+      }
+    ],
+    "related_services": [
+      { "slug": "odour-removal-carpet-calgary", "name": "Odour Removal" },
+      { "slug": "stain-removal-carpet-calgary", "name": "Stain Removal" },
+      { "slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning" },
+      { "slug": "steam-cleaning-carpet-calgary", "name": "Steam Cleaning" }
+    ]
+  }
+}

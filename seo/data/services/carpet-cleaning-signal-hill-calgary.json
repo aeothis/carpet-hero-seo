@@ -1,0 +1,35 @@
+{
+  "slug": "carpet-cleaning-signal-hill-calgary",
+  "type": "location",
+  "meta": {
+    "title": "Carpet Cleaning Signal Hill Calgary | Carpet Hero",
+    "description": "Professional carpet cleaning in Signal Hill, Patterson, and Springbank Hill. Owner-operated, 1-hour dry time, 100% non-toxic. Starting at $129. Call 403-400-4026.",
+    "keywords": ["carpet cleaning Signal Hill Calgary", "carpet cleaner Patterson Calgary", "carpet cleaning Springbank Hill Calgary", "west Calgary carpet cleaning"]
+  },
+  "content": {
+    "heading": "Carpet Cleaning in Signal Hill, Patterson & Springbank Hill",
+    "subtitle": "Owner-operated carpet cleaning for Calgary's west-side hill communities.",
+    "service_area": "Signal Hill, Patterson, Springbank Hill, and surrounding SW Calgary west-side neighbourhoods",
+    "intro": "Signal Hill, Patterson, and Springbank Hill are established west-Calgary communities with larger homes, quality carpet, and homeowners who expect a professional result. Carpet Hero serves all three with a straightforward, owner-operated approach: low-moisture or steam cleaning depending on your carpet's needs, 1-hour dry time, and non-toxic products throughout. Adam is on every job himself. Starts at $129 for 3 bedrooms.",
+    "highlights": [
+      {"icon": "⏱️", "heading": "1-Hour Dry Time", "body": "Our low-moisture method means your carpets are dry and ready to walk on within the hour. No fans left running, no moisture sitting in the subfloor."},
+      {"icon": "🌿", "heading": "100% Non-Toxic", "body": "Safe for kids, pets, and anyone with sensitivities. No harsh chemicals, ever. Right for the family and pet-friendly homes throughout this area."},
+      {"icon": "💰", "heading": "Starts at $129", "body": "3 bedrooms cleaned starting at $129. Larger Signal Hill and Springbank Hill homes are priced clearly upfront."},
+      {"icon": "👤", "heading": "Owner Operated", "body": "Adam personally handles every job in Signal Hill, Patterson, and Springbank Hill. Not a franchise, not a crew, just the owner."}
+    ],
+    "why_carpet_hero": "The west-side communities of Signal Hill and Springbank Hill tend to have larger homes with more carpet to maintain. Adam brings a thorough and consistent approach to every job, and the money-back guarantee ensures that every Signal Hill and Patterson homeowner is satisfied with the result.",
+    "faq": [
+      {"q": "Do you clean carpets in Signal Hill, Patterson, and Springbank Hill?", "a": "Yes. Carpet Hero regularly serves all three communities. Call 403-400-4026 or book online at carpethero.ca/book-now."},
+      {"q": "We have a large 4-bedroom home in Springbank Hill. What would cleaning cost?", "a": "Pricing starts at $129 for 3 bedrooms. A 4-bedroom home would be priced based on room count, and Adam will quote the full amount before any work begins."},
+      {"q": "How long will my Signal Hill carpets take to dry?", "a": "With low-moisture cleaning, most carpets are dry within 1 hour. Thicker carpet in larger bedrooms may vary slightly, but Adam keeps dry time as short as possible."},
+      {"q": "Do you move furniture in Patterson homes before cleaning?", "a": "Light furniture like chairs and smaller tables are moved at no extra charge. For large items like king beds and heavy sectionals, please clear those areas before Adam arrives."},
+      {"q": "Are your products safe for households with allergies or asthma?", "a": "Yes. All products used by Carpet Hero are 100% non-toxic and free of harsh chemicals. Many customers in Signal Hill and Springbank Hill specifically book because of allergy and air quality concerns."}
+    ],
+    "related_services": [
+      {"slug": "carpet-cleaning-sw-calgary", "name": "Carpet Cleaning SW Calgary"},
+      {"slug": "pet-stain-carpet-cleaning-calgary", "name": "Pet Stain Removal"},
+      {"slug": "upholstery-cleaning-calgary", "name": "Upholstery Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning"}
+    ]
+  }
+}

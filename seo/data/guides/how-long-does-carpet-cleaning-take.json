@@ -1,0 +1,105 @@
+{
+  "slug": "how-long-does-carpet-cleaning-take",
+  "type": "howto",
+  "meta": {
+    "title": "How Long Does Carpet Cleaning Take? | Carpet Hero Calgary",
+    "description": "Time estimates for professional carpet cleaning by room count, method, and condition. What affects how long a job takes in a Calgary home.",
+    "keywords": ["how long does carpet cleaning take", "carpet cleaning time Calgary", "how long does carpet cleaning take per room"]
+  },
+  "content": {
+    "title": "How Long Does Carpet Cleaning Take?",
+    "subtitle": "Time estimates by room count and cleaning method, plus what slows the job down.",
+    "read_time": "4 min read",
+    "updated_date": "March 2026",
+    "intro": "Most professional carpet cleaning jobs for a typical Calgary home take between 1 and 3 hours for the cleaning itself. The total time in your home depends on room count, carpet condition, and cleaning method. Drying time is a separate question, and the answer varies widely depending on the method used.",
+    "sections": [
+      {
+        "heading": "Time Estimates by Room Count",
+        "paragraphs": [
+          "As a general guide: 1 to 2 rooms take about 45 minutes to an hour. A typical 3-bedroom home takes 1.5 to 2.5 hours. Larger homes with 4 or more carpeted rooms can take 3 hours or more. These are rough estimates for cleaning time only and assume the rooms are cleared of small items before the cleaner arrives.",
+          "Hallways, staircases, and landings add meaningful time because of their layout and the number of passes required. A staircase can take 20 to 30 minutes on its own depending on width and condition."
+        ],
+        "tip_box": {
+          "label": "Key Insight",
+          "body": "Clearing small items from the floor before your cleaner arrives can shave 20 to 30 minutes off the total time. The cleaner spends their time cleaning, not moving things."
+        }
+      },
+      {
+        "heading": "How Carpet Condition Affects Time",
+        "paragraphs": [
+          "Heavily soiled carpet, pet stains, and areas that need pre-treatment all add time to the job. A carpet that hasn't been professionally cleaned in several years will take longer than one maintained on an annual schedule.",
+          "Heavily trafficked Calgary homes, especially those with kids, multiple pets, or proximity to unpaved roads, tend to have more embedded soil. This requires more passes and additional pre-treatment time."
+        ],
+        "tip_box": null
+      },
+      {
+        "heading": "Cleaning Method Matters",
+        "paragraphs": [
+          "Hot water extraction (sometimes called steam cleaning) involves injecting heated water and solution into the carpet and extracting it with a powerful vacuum. It is thorough but requires significant drying time afterward, typically 6 to 12 hours or more.",
+          "Low-moisture carpet cleaning, which Carpet Hero uses, applies less water and uses cleaning compounds that encapsulate soil for easy extraction. Cleaning time is similar to hot water extraction, but drying time drops to around 1 hour. For households with children, pets, or anyone who needs to use the space the same day, the drying time difference is significant."
+        ],
+        "tip_box": {
+          "label": "Pro Tip",
+          "body": "If you need your carpet usable the same day, low-moisture cleaning is the right choice. Carpet Hero's method means roughly 1-hour dry time versus the 6 to 12 hours typical with heavy steam extraction."
+        }
+      },
+      {
+        "heading": "What Slows a Carpet Cleaning Job Down",
+        "paragraphs": [
+          "Heavy furniture that needs to be moved, multiple staircase landings, extensive pre-treatment for set-in stains, and rooms cluttered with small items all add time. Giving your cleaner clear access to the carpet is the biggest thing you can do to keep the job running on schedule.",
+          "Also factor in setup and pack-down time. Equipment loading, moving through the home, and final inspection typically add 15 to 30 minutes on top of the active cleaning time."
+        ],
+        "tip_box": null
+      },
+      {
+        "heading": "Planning Your Day Around Carpet Cleaning",
+        "paragraphs": [
+          "For a standard 3-bedroom Calgary home with Carpet Hero, allow 2 to 3 hours for cleaning and setup, plus about 1 hour of drying time. You can usually be fully back in the space within 3 to 4 hours of the cleaner arriving. Keep pets and young children out of cleaned rooms until the carpet is dry.",
+          "If you're scheduling around a specific event like a move-in, move-out, or gathering, booking a couple of days in advance gives you a buffer and the best choice of time slots."
+        ],
+        "tip_box": {
+          "label": "Good to Know",
+          "body": "Carpet Hero's 1-hour dry time means you can schedule a morning clean and have your home back to normal by early afternoon."
+        }
+      }
+    ],
+    "cta": {
+      "heading": "Want an accurate time estimate?",
+      "body": "Call Carpet Hero at 403-400-4026 for a quote and time estimate based on your home's layout. Owner-operated, non-toxic, 1-hour dry time. Serving Calgary and surrounding areas.",
+      "button_text": "Book a Cleaning"
+    },
+    "faq": [
+      {
+        "q": "How long does it take to clean 3 bedrooms of carpet?",
+        "a": "For a typical 3-bedroom home, expect 1.5 to 2.5 hours of active cleaning time. Add setup and pack-down and plan for a 2 to 3 hour appointment window."
+      },
+      {
+        "q": "How long does carpet cleaning take to dry?",
+        "a": "Drying time depends heavily on the method used. Hot water extraction typically requires 6 to 12 hours. Carpet Hero's low-moisture method results in about 1-hour drying time."
+      },
+      {
+        "q": "Can I walk on carpet immediately after cleaning?",
+        "a": "With Carpet Hero's low-moisture method, carpet is dry in about an hour and ready for normal use. It is best to wear clean socks rather than bare feet or outdoor shoes until fully dry."
+      },
+      {
+        "q": "Does carpet cleaning take longer with pets?",
+        "a": "Yes. Pet stains and odour areas typically require pre-treatment, which adds time. Heavily pet-trafficked homes may also need more thorough cleaning passes. The cleaner should factor this into the estimate when you book."
+      },
+      {
+        "q": "How much does carpet cleaning cost in Calgary?",
+        "a": "Carpet Hero's cleaning starts at $129 for 3 bedrooms. Call 403-400-4026 to get a quote based on your specific room count and situation."
+      }
+    ],
+    "sidebar_cta": {
+      "heading": "Done in a day",
+      "body": "Carpet Hero completes most Calgary jobs in under 3 hours, with 1-hour dry time. Book online or call 403-400-4026.",
+      "button_text": "Book Now"
+    },
+    "related_services": [
+      {"slug": "low-moisture-carpet-cleaning-calgary", "name": "Low Moisture Carpet Cleaning"},
+      {"slug": "steam-cleaning-carpet-calgary", "name": "Steam Cleaning"},
+      {"slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning"},
+      {"slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Carpet Cleaning"}
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "low-moisture-carpet-cleaning-calgary",
+  "type": "service",
+  "meta": {
+    "title": "Low-Moisture Carpet Cleaning Calgary | 1-Hour Dry Time | Carpet Hero",
+    "description": "Low-moisture encapsulation carpet cleaning in Calgary. Dry in 1 hour, non-toxic, great for rentals and offices. Owner-operated. Starting at $129. Call 403-400-4026.",
+    "keywords": ["low moisture carpet cleaning Calgary", "encapsulation carpet cleaning Calgary", "quick dry carpet cleaning Calgary", "dry carpet cleaning Calgary"]
+  },
+  "content": {
+    "heading": "Low-Moisture Carpet Cleaning in Calgary",
+    "subtitle": "Fast, effective carpet cleaning that's dry in about an hour — ideal for rentals, offices, and busy households.",
+    "service_area": "Calgary, Airdrie, Chestermere, Okotoks, and Cochrane",
+    "intro": "Low-moisture carpet cleaning uses encapsulation technology to break down and crystallize dirt in the carpet fibres, which is then vacuumed away. Because it uses very little water, carpets are typically dry in about an hour. It's an excellent choice for commercial spaces, rental properties, or any situation where you need the carpet usable again the same day.",
+    "highlights": [
+      {
+        "icon": "⏱️",
+        "heading": "1-Hour Dry Time",
+        "body": "Carpets are typically dry within an hour of cleaning. No wet carpet, no waiting around, no disruption to your day."
+      },
+      {
+        "icon": "🌿",
+        "heading": "Non-Toxic Formula",
+        "body": "The encapsulation solution used is 100% non-toxic and leaves no sticky residue. Carpets actually stay cleaner longer because there's no residue to attract dirt."
+      },
+      {
+        "icon": "🏢",
+        "heading": "Great for Commercial Use",
+        "body": "Perfect for offices, retail spaces, and rentals where business can't stop for carpet cleaning. In and done without disrupting operations."
+      },
+      {
+        "icon": "♻️",
+        "heading": "Environmentally Friendly",
+        "body": "Uses significantly less water than steam cleaning, making it a lower-impact option without sacrificing cleaning results."
+      }
+    ],
+    "why_carpet_hero": "Adam offers both low-moisture and steam cleaning because not every carpet or situation calls for the same method. For clients who need a quick turnaround, light-to-medium soiling addressed, or regular maintenance cleaning between deeper annual cleans, low-moisture is often the smarter choice. Adam will recommend what's right for your carpet rather than defaulting to the most expensive option.",
+    "faq": [
+      {
+        "question": "Is low-moisture cleaning as effective as steam cleaning?",
+        "answer": "For regular maintenance and light-to-medium soiling, low-moisture cleaning delivers excellent results. For heavily soiled carpets, deep-set stains, or sanitizing needs, steam cleaning goes deeper. Many carpets benefit from alternating between methods — Adam can advise what suits your situation."
+      },
+      {
+        "question": "How does encapsulation cleaning work?",
+        "answer": "A crystallizing polymer solution is worked into the carpet fibres, encapsulating dirt and soil particles. Once dry, the crystals are vacuumed away. Unlike shampooing, it leaves no sticky residue, so carpets stay cleaner longer."
+      },
+      {
+        "question": "Is low-moisture cleaning suitable for all carpet types?",
+        "answer": "It works well on most synthetic commercial and residential carpets. Adam checks your carpet type before recommending a method — some delicate or heavily soiled carpets benefit more from steam extraction."
+      },
+      {
+        "question": "Can I walk on the carpet right after low-moisture cleaning?",
+        "answer": "Yes, within about an hour. This is one of the main advantages of the method. You won't need to avoid rooms or put down runners to protect wet carpets."
+      },
+      {
+        "question": "Is low-moisture cleaning good for move-out cleans?",
+        "answer": "It's one of the best options for move-out cleans because the quick dry time means you can have inspections or new tenants in the same day. Adam services many rental properties in Calgary for exactly this reason."
+      }
+    ],
+    "related_services": [
+      { "slug": "steam-cleaning-carpet-calgary", "name": "Steam Cleaning" },
+      { "slug": "move-out-carpet-cleaning-calgary", "name": "Move-Out Cleaning" },
+      { "slug": "commercial-carpet-cleaning-calgary", "name": "Commercial Carpet Cleaning" },
+      { "slug": "deep-carpet-cleaning-calgary", "name": "Deep Carpet Cleaning" }
+    ]
+  }
+}
